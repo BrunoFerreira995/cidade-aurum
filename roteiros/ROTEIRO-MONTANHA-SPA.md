@@ -192,3 +192,12 @@ O único momento em que a câmara “deixa de ser testemunha”. Regras:
 - **Astrologia:** os termos (Sol, Lua, Ascendente, trânsito de Saturno, solstício) são usados com rigor suficiente para um leigo e poesia suficiente para um iniciado.
 - **Som:** sem banda sonora melódica; ambiências (vento, água, sino de vento, lareira, papel) e, nos “entrar no ator”, batimento cardíaco + drone cristalino em lá. No Movimento 8 entra um coro muito discreto no momento em que o sol rompe o mar de nuvens.
 - **Cor e continuidade:** a mesma estrela acesa sobre o vale no Prólogo e no Epílogo; o mesmo plano da estância (o primeiro e o último do filme), para fechar o círculo.
+
+
+---
+
+## 8. Implementação no renderer C++ (`--montanha`)
+
+O filme foi renderizado como modo `--montanha` do `city-cpp`: 324 000 frames · 30 fps · 10 800 s · 270×480 · H.264 yuv420p BT.709 · CRF 27 · **174,8 MB** · **10 min 54 s** de ponta a ponta (2,02 ms/frame, 495 fps efetivos; checksum `72fa7aa1ff760380`). `out/ascendente-sheet.jpg` (12 frames a cada 15 min) e `out/stills-ascendente/` (8 stills) acompanham o vídeo.
+
+Mapeamento da implementação: movimentos de 20 min = `M_CYC[9][8]` (ciclos de 8 enquadramentos de 3 s: estância, piscina, sala do zodíaco/mesa, observatório, terraço, miradouro, trilho); push-ins = janelas `{16–20 s Inês → piscina; 56:00–60:00 Marta → piscina; 1:52:00–1:56:00 Inês → trilho; 2:14:00–2:16:00 Marta → mesa; 2:36:00–2:40:00 Inês(clímax) → miradouro; 2:56:00–3:00:00 Inês → miradouro}` (aproximação linear até 0,95 m do rosto → travessia para a constelação de 8 estrelas / zodíaco a rodar → corte para o enquadramento seguinte); luz em 19 keyframes (amanhecer → dia → poente → noite 1 → dia 2 nublado → tempestade de neve → noite limpa → pré-amanhecer → solstício dourado → manhã; fade final para ouro-creme nos últimos 60 s).
