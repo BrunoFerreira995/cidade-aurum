@@ -1,0 +1,1424 @@
+[
+ {
+  "i": 0,
+  "t": 9.0,
+  "end": 9.877,
+  "who": "TOMÁS",
+  "text": "Inês.",
+  "note": "A recebê-la nos degraus.",
+  "dur": 0.877
+ },
+ {
+  "i": 1,
+  "t": 11.0,
+  "end": 15.959,
+  "who": "TOMÁS",
+  "text": "Foi a Marta. Ela viu pelo mapa que a senhora chegava ao amanhecer.",
+  "note": "",
+  "dur": 4.959
+ },
+ {
+  "i": 2,
+  "t": 16.109,
+  "end": 18.987,
+  "who": "INÊS",
+  "text": "Eu não disse a ninguém a que horas chegava.",
+  "note": "",
+  "dur": 2.878
+ },
+ {
+  "i": 3,
+  "t": 19.137,
+  "end": 23.332,
+  "who": "TOMÁS",
+  "text": "Aqui o céu diz. O chá está quente lá dentro.",
+  "note": "",
+  "dur": 4.196
+ },
+ {
+  "i": 4,
+  "t": 23.482,
+  "end": 24.868,
+  "who": "INÊS",
+  "text": "Oito estrelas.",
+  "note": "No quarto 7, a contar as estrelas da carta A Estrela.",
+  "dur": 1.386
+ },
+ {
+  "i": 5,
+  "t": 25.018,
+  "end": 28.651,
+  "who": "MARTA",
+  "text": "Uma para cada coisa que ainda não sabes dizer.",
+  "note": "Voz fora de cena, suave.",
+  "dur": 3.633
+ },
+ {
+  "i": 6,
+  "t": 28.801,
+  "end": 29.365,
+  "who": "INÊS",
+  "text": "Rui...",
+  "note": "Sussurra, ao escrever o nome no vidro. Entra o push-in.",
+  "dur": 0.564
+ },
+ {
+  "i": 7,
+  "t": 31.0,
+  "end": 34.19,
+  "who": "RUI",
+  "text": "Avisa-me quando o céu estiver inteiro.",
+  "note": "Voz interior, durante a constelação.",
+  "dur": 3.19
+ },
+ {
+  "i": 8,
+  "t": 1224.0,
+  "end": 1230.944,
+  "who": "MARTA",
+  "text": "Bem-vindos ao Retiro do Céu Inteiro. Esta semana não vamos prever nada. Vamos ler.",
+  "note": "Na Sala do Zodíaco, aos hóspedes.",
+  "dur": 6.944
+ },
+ {
+  "i": 9,
+  "t": 1232.0,
+  "end": 1235.733,
+  "who": "HEITOR",
+  "text": "E quando é que se fala da minha proposta, Marta?",
+  "note": "",
+  "dur": 3.733
+ },
+ {
+  "i": 10,
+  "t": 1236.0,
+  "end": 1240.829,
+  "who": "MARTA",
+  "text": "Ao domingo, depois do solstício. Hoje falamos de céu.",
+  "note": "",
+  "dur": 4.829
+ },
+ {
+  "i": 11,
+  "t": 1262.0,
+  "end": 1266.947,
+  "who": "HEITOR",
+  "text": "Eu acredito em coisas que se medem. Mas respeito a tradição.",
+  "note": "",
+  "dur": 4.947
+ },
+ {
+  "i": 12,
+  "t": 1267.097,
+  "end": 1271.784,
+  "who": "MARTA",
+  "text": "E nós respeitamos quem mede. Venha ler, senhor Heitor.",
+  "note": "",
+  "dur": 4.687
+ },
+ {
+  "i": 13,
+  "t": 1300.0,
+  "end": 1305.721,
+  "who": "CLARA",
+  "text": "Isto é bonito. Mas nós viemos decidir se casamos em Junho ou se acabamos em Janeiro.",
+  "note": "",
+  "dur": 5.721
+ },
+ {
+  "i": 14,
+  "t": 1306.0,
+  "end": 1309.571,
+  "who": "MIGUEL",
+  "text": "Ela diz nós. Eu ainda não disse nada.",
+  "note": "",
+  "dur": 3.571
+ },
+ {
+  "i": 15,
+  "t": 1311.0,
+  "end": 1315.283,
+  "who": "MARTA",
+  "text": "É por isso que os Enamorados são duas figuras, e não uma.",
+  "note": "A passar pelo corredor.",
+  "dur": 4.283
+ },
+ {
+  "i": 16,
+  "t": 1330.0,
+  "end": 1333.132,
+  "who": "OLÍVIA",
+  "text": "Eu vim para não decidir nada durante uma semana.",
+  "note": "",
+  "dur": 3.132
+ },
+ {
+  "i": 17,
+  "t": 1334.0,
+  "end": 1338.726,
+  "who": "MARTA",
+  "text": "Então começou bem. Aqui as decisões tomam-se sozinhas.",
+  "note": "",
+  "dur": 4.726
+ },
+ {
+  "i": 18,
+  "t": 1356.0,
+  "end": 1360.242,
+  "who": "ARTUR",
+  "text": "A senhora sabe que eu passei a vida a olhar para cima?",
+  "note": "",
+  "dur": 4.242
+ },
+ {
+  "i": 19,
+  "t": 1360.392,
+  "end": 1364.286,
+  "who": "MARTA",
+  "text": "Sei. E mesmo assim veio até cá para ver melhor.",
+  "note": "",
+  "dur": 3.894
+ },
+ {
+  "i": 20,
+  "t": 1378.0,
+  "end": 1380.658,
+  "who": "LÍDIA",
+  "text": "Ouvi dizer que aqui o céu é outro.",
+  "note": "",
+  "dur": 2.658
+ },
+ {
+  "i": 21,
+  "t": 1382.0,
+  "end": 1386.664,
+  "who": "MARTA",
+  "text": "O céu é o mesmo. Aqui é que há menos coisas entre nós e ele.",
+  "note": "",
+  "dur": 4.664
+ },
+ {
+  "i": 22,
+  "t": 1400.0,
+  "end": 1403.884,
+  "who": "VICENTE",
+  "text": "Essa porta não se abre. Não desde o fogo.",
+  "note": "No corredor da Ala Nascente.",
+  "dur": 3.884
+ },
+ {
+  "i": 23,
+  "t": 1406.0,
+  "end": 1407.114,
+  "who": "INÊS",
+  "text": "Que fogo?",
+  "note": "",
+  "dur": 1.114
+ },
+ {
+  "i": 24,
+  "t": 1409.0,
+  "end": 1413.172,
+  "who": "VICENTE",
+  "text": "O da noite da leitura. Pergunte à senhora Marta.",
+  "note": "",
+  "dur": 4.172
+ },
+ {
+  "i": 25,
+  "t": 1436.0,
+  "end": 1436.564,
+  "who": "INÊS",
+  "text": "Rui...",
+  "note": "Ao encontrar o nome no livro de hóspedes.",
+  "dur": 0.564
+ },
+ {
+  "i": 26,
+  "t": 1438.6,
+  "end": 1440.385,
+  "who": "MARTA",
+  "text": "O chá está servido.",
+  "note": "A fechar o livro com a mão.",
+  "dur": 1.785
+ },
+ {
+  "i": 27,
+  "t": 1454.0,
+  "end": 1458.409,
+  "who": "DAMIÃO",
+  "text": "Trinta anos, Marta. E a ala continua fechada.",
+  "note": "A chegar com a mala de cartas.",
+  "dur": 4.409
+ },
+ {
+  "i": 28,
+  "t": 1461.0,
+  "end": 1463.774,
+  "who": "MARTA",
+  "text": "Damião... Ainda bem que vieste.",
+  "note": "",
+  "dur": 2.774
+ },
+ {
+  "i": 29,
+  "t": 2414.0,
+  "end": 2423.598,
+  "who": "MARTA",
+  "text": "Nesta casa lemos o céu e lemos as cartas. Não para saber o que vai acontecer. Para ver o que já está a acontecer.",
+  "note": "Jantar; ao nível da mesa.",
+  "dur": 9.598
+ },
+ {
+  "i": 30,
+  "t": 2432.0,
+  "end": 2435.785,
+  "who": "SALOMÉ",
+  "text": "Comei. Que as cartas não enchem a barriga a ninguém.",
+  "note": "",
+  "dur": 3.785
+ },
+ {
+  "i": 31,
+  "t": 2440.0,
+  "end": 2445.016,
+  "who": "HEITOR",
+  "text": "Marta, com todo o respeito: eu não acredito em nada disto.",
+  "note": "",
+  "dur": 5.016
+ },
+ {
+  "i": 32,
+  "t": 2445.166,
+  "end": 2450.9,
+  "who": "MARTA",
+  "text": "Ótimo. Os que não acreditam são os que melhor lêem. Olham sem rede.",
+  "note": "",
+  "dur": 5.734
+ },
+ {
+  "i": 33,
+  "t": 2466.0,
+  "end": 2469.307,
+  "who": "OLÍVIA",
+  "text": "A Justiça. Isto quer dizer que sou culpada?",
+  "note": "",
+  "dur": 3.307
+ },
+ {
+  "i": 34,
+  "t": 2471.0,
+  "end": 2476.785,
+  "who": "MARTA",
+  "text": "Quer dizer que a senhora é juíza até de si mesma. E que já julgou bastante.",
+  "note": "",
+  "dur": 5.785
+ },
+ {
+  "i": 35,
+  "t": 2484.0,
+  "end": 2488.288,
+  "who": "HEITOR",
+  "text": "E esta? O Imperador. Sou eu, suponho.",
+  "note": "",
+  "dur": 4.288
+ },
+ {
+  "i": 36,
+  "t": 2489.0,
+  "end": 2497.216,
+  "who": "MARTA",
+  "text": "Não é o senhor que manda na carta. É a carta que manda no senhor. O Imperador é aquele que tem medo de perder.",
+  "note": "",
+  "dur": 8.216
+ },
+ {
+  "i": 37,
+  "t": 2504.0,
+  "end": 2507.918,
+  "who": "LÍDIA",
+  "text": "A Lua... eu vivo atrás dela. E nunca a encontro.",
+  "note": "",
+  "dur": 3.918
+ },
+ {
+  "i": 38,
+  "t": 2509.0,
+  "end": 2513.109,
+  "who": "MARTA",
+  "text": "A lua é o medo. O medo também é uma forma de procurar.",
+  "note": "",
+  "dur": 4.109
+ },
+ {
+  "i": 39,
+  "t": 2521.0,
+  "end": 2523.959,
+  "who": "INÊS",
+  "text": "É do meu irmão. Ele morreu há um ano.",
+  "note": "A entregar o envelope pardo.",
+  "dur": 2.959
+ },
+ {
+  "i": 40,
+  "t": 2528.0,
+  "end": 2537.892,
+  "who": "MARTA",
+  "text": "Rui. Sol em Peixes, Lua em Escorpião, Ascendente em Virgem. Um homem que sentia tudo dentro de casa e sorria para fora.",
+  "note": "A ler o mapa natal.",
+  "dur": 9.892
+ },
+ {
+  "i": 41,
+  "t": 2540.0,
+  "end": 2542.484,
+  "who": "INÊS",
+  "text": "Ele esteve aqui, não esteve?",
+  "note": "",
+  "dur": 2.484
+ },
+ {
+  "i": 42,
+  "t": 2544.0,
+  "end": 2546.971,
+  "who": "MARTA",
+  "text": "Oito verões. Era o meu melhor aluno.",
+  "note": "",
+  "dur": 2.971
+ },
+ {
+  "i": 43,
+  "t": 2552.0,
+  "end": 2558.497,
+  "who": "INÊS",
+  "text": "Ele pediu-me para lhe dizer quando o céu estivesse inteiro. Eu não sei o que isso quer dizer.",
+  "note": "",
+  "dur": 6.497
+ },
+ {
+  "i": 44,
+  "t": 2562.0,
+  "end": 2566.455,
+  "who": "MARTA",
+  "text": "Não é ele que precisa de saber, minha querida. És tu.",
+  "note": "",
+  "dur": 4.455
+ },
+ {
+  "i": 45,
+  "t": 2572.0,
+  "end": 2584.654,
+  "who": "MARTA",
+  "text": "A torre não cai por castigo. Cai porque estava a tapar-te o céu. A lua é o medo. O teu, não o dele. E a Estrela... a Estrela já a tens há dois dias no quarto.",
+  "note": "A virar as três cartas.",
+  "dur": 12.654
+ },
+ {
+  "i": 46,
+  "t": 3360.0,
+  "end": 3361.927,
+  "who": "MARTA",
+  "text": "Agora vem ver o céu.",
+  "note": "Durante o push-in em Marta (voz sobreposta).",
+  "dur": 1.927
+ },
+ {
+  "i": 47,
+  "t": 3546.0,
+  "end": 3549.19,
+  "who": "RUI",
+  "text": "Avisa-me quando o céu estiver inteiro.",
+  "note": "Voz interior, no zodíaco a rodar.",
+  "dur": 3.19
+ },
+ {
+  "i": 48,
+  "t": 3612.0,
+  "end": 3621.318,
+  "who": "TOMÁS",
+  "text": "A água daqui sobe a quarenta e dois graus. Dizem que vem do centro da terra. Eu digo que vem do céu. Passa é por baixo.",
+  "note": "Na piscina, noite 1.",
+  "dur": 9.318
+ },
+ {
+  "i": 49,
+  "t": 3628.0,
+  "end": 3630.08,
+  "who": "INÊS",
+  "text": "E o senhor acredita nisso?",
+  "note": "",
+  "dur": 2.08
+ },
+ {
+  "i": 50,
+  "t": 3632.0,
+  "end": 3635.433,
+  "who": "TOMÁS",
+  "text": "Acredito na água. O resto é conversa.",
+  "note": "",
+  "dur": 3.433
+ },
+ {
+  "i": 51,
+  "t": 3646.0,
+  "end": 3649.513,
+  "who": "INÊS",
+  "text": "Nunca tinha estado num sítio onde se lê o céu.",
+  "note": "",
+  "dur": 3.513
+ },
+ {
+  "i": 52,
+  "t": 3652.0,
+  "end": 3655.427,
+  "who": "TOMÁS",
+  "text": "Também se lê a água. A água não mente.",
+  "note": "",
+  "dur": 3.427
+ },
+ {
+  "i": 53,
+  "t": 3666.0,
+  "end": 3671.791,
+  "who": "TOMÁS",
+  "text": "Hoje à noite o céu fecha-se. Amanhã, ao nascer do sol, abre-se inteiro.",
+  "note": "",
+  "dur": 5.791
+ },
+ {
+  "i": 54,
+  "t": 3880.0,
+  "end": 3883.895,
+  "who": "BEATRIZ",
+  "text": "Solte os ombros. A senhora carrega o mundo ali.",
+  "note": "Dia 2, na sala de massagens.",
+  "dur": 3.895
+ },
+ {
+  "i": 55,
+  "t": 3888.0,
+  "end": 3889.247,
+  "who": "INÊS",
+  "text": "Só um mapa.",
+  "note": "",
+  "dur": 1.247
+ },
+ {
+  "i": 56,
+  "t": 3892.0,
+  "end": 3894.658,
+  "who": "BEATRIZ",
+  "text": "Os mapas pesam mais que o mundo.",
+  "note": "",
+  "dur": 2.658
+ },
+ {
+  "i": 57,
+  "t": 3910.0,
+  "end": 3912.323,
+  "who": "CLARA",
+  "text": "Então casamos ou não casamos?",
+  "note": "Ao almoço, a mostrar Os Enamorados.",
+  "dur": 2.323
+ },
+ {
+  "i": 58,
+  "t": 3916.0,
+  "end": 3923.209,
+  "who": "MARTA",
+  "text": "Os Enamorados não prometem para sempre. Prometem escolher outra vez. Todos os dias.",
+  "note": "",
+  "dur": 7.209
+ },
+ {
+  "i": 59,
+  "t": 3926.0,
+  "end": 3927.652,
+  "who": "MIGUEL",
+  "text": "E se eu escolher mal?",
+  "note": "",
+  "dur": 1.652
+ },
+ {
+  "i": 60,
+  "t": 3930.0,
+  "end": 3933.342,
+  "who": "MARTA",
+  "text": "Escolhe. E depois escolhe outra vez.",
+  "note": "",
+  "dur": 3.342
+ },
+ {
+  "i": 61,
+  "t": 3980.0,
+  "end": 3988.855,
+  "who": "ARTUR",
+  "text": "Vi o céu inteiro pela primeira vez aos nove anos, num quintal do Alentejo. Nunca mais deixei de o procurar.",
+  "note": "",
+  "dur": 8.855
+ },
+ {
+  "i": 62,
+  "t": 3992.0,
+  "end": 3995.715,
+  "who": "MARTA",
+  "text": "O Mundo é isso: saber que a viagem não acaba.",
+  "note": "",
+  "dur": 3.715
+ },
+ {
+  "i": 63,
+  "t": 4040.0,
+  "end": 4045.924,
+  "who": "AURORA",
+  "text": "Projecto Sala do Céu Inteiro. Autor: Rui. Isto é do teu irmão, não é?",
+  "note": "No arquivo do telescópio.",
+  "dur": 5.924
+ },
+ {
+  "i": 64,
+  "t": 4050.0,
+  "end": 4052.149,
+  "who": "INÊS",
+  "text": "Onde é que encontraste isso?",
+  "note": "",
+  "dur": 2.149
+ },
+ {
+  "i": 65,
+  "t": 4054.0,
+  "end": 4058.057,
+  "who": "AURORA",
+  "text": "No arquivo. E há uma peça que falta: o horizonte.",
+  "note": "",
+  "dur": 4.057
+ },
+ {
+  "i": 66,
+  "t": 4140.0,
+  "end": 4147.329,
+  "who": "HEITOR",
+  "text": "Isto é bonito, Marta, mas não se paga. Tenho uma proposta para a ala fechada e para o resto.",
+  "note": "No terraço, o céu a fechar-se.",
+  "dur": 7.329
+ },
+ {
+  "i": 67,
+  "t": 4152.0,
+  "end": 4156.109,
+  "who": "MARTA",
+  "text": "A ala não está à venda. Ainda não está acabada.",
+  "note": "",
+  "dur": 4.109
+ },
+ {
+  "i": 68,
+  "t": 4160.0,
+  "end": 4162.519,
+  "who": "HEITOR",
+  "text": "Não está acabada há oito anos.",
+  "note": "",
+  "dur": 2.519
+ },
+ {
+  "i": 69,
+  "t": 4164.0,
+  "end": 4166.322,
+  "who": "MARTA",
+  "text": "Por isso é que não está à venda.",
+  "note": "",
+  "dur": 2.322
+ },
+ {
+  "i": 70,
+  "t": 4920.0,
+  "end": 4924.265,
+  "who": "VICENTE",
+  "text": "Chega para as luzes. Para as caldeiras, não.",
+  "note": "Após o apagão; velas por toda a casa.",
+  "dur": 4.265
+ },
+ {
+  "i": 71,
+  "t": 4940.0,
+  "end": 4944.375,
+  "who": "SALOMÉ",
+  "text": "Com esta neve ninguém sai. Está tudo fechado lá fora.",
+  "note": "",
+  "dur": 4.375
+ },
+ {
+  "i": 72,
+  "t": 4950.0,
+  "end": 4956.038,
+  "who": "MARTA",
+  "text": "Então fiquem junto às velas. A noite mais escura é a que traz as perguntas.",
+  "note": "",
+  "dur": 6.038
+ },
+ {
+  "i": 73,
+  "t": 5020.0,
+  "end": 5023.957,
+  "who": "OLÍVIA",
+  "text": "A senhora já não me está a ler. Está-me a devolver o espelho.",
+  "note": "À luz de velas, A Justiça outra vez.",
+  "dur": 3.957
+ },
+ {
+  "i": 74,
+  "t": 5030.0,
+  "end": 5032.365,
+  "who": "MARTA",
+  "text": "E o que é que o espelho mostra?",
+  "note": "",
+  "dur": 2.365
+ },
+ {
+  "i": 75,
+  "t": 5036.0,
+  "end": 5039.727,
+  "who": "OLÍVIA",
+  "text": "Que eu já decidi. Só não tive coragem de assinar.",
+  "note": "",
+  "dur": 3.727
+ },
+ {
+  "i": 76,
+  "t": 5042.0,
+  "end": 5045.123,
+  "who": "MARTA",
+  "text": "A coragem também se tira como uma carta.",
+  "note": "",
+  "dur": 3.123
+ },
+ {
+  "i": 77,
+  "t": 5120.0,
+  "end": 5125.722,
+  "who": "HEITOR",
+  "text": "A minha empresa está falida. Comprar esta estância é o meu último movimento.",
+  "note": "",
+  "dur": 5.722
+ },
+ {
+  "i": 78,
+  "t": 5130.0,
+  "end": 5131.194,
+  "who": "MARTA",
+  "text": "Ou o primeiro.",
+  "note": "",
+  "dur": 1.194
+ },
+ {
+  "i": 79,
+  "t": 5180.0,
+  "end": 5185.514,
+  "who": "LÍDIA",
+  "text": "A Torre. A minha torre já caiu. Só quero uma fotografia que preste.",
+  "note": "",
+  "dur": 5.514
+ },
+ {
+  "i": 80,
+  "t": 5188.0,
+  "end": 5190.764,
+  "who": "MARTA",
+  "text": "Então já estás livre para a tirar.",
+  "note": "",
+  "dur": 2.764
+ },
+ {
+  "i": 81,
+  "t": 5300.0,
+  "end": 5302.484,
+  "who": "INÊS",
+  "text": "Ele esteve aqui, não esteve?",
+  "note": "Na cozinha, com Marta.",
+  "dur": 2.484
+ },
+ {
+  "i": 82,
+  "t": 5306.0,
+  "end": 5312.523,
+  "who": "MARTA",
+  "text": "Oito verões. Era o meu melhor aluno. Era ele que tinha posto o projecto a funcionar.",
+  "note": "",
+  "dur": 6.523
+ },
+ {
+  "i": 83,
+  "t": 5320.0,
+  "end": 5328.189,
+  "who": "MARTA",
+  "text": "Quando o fogo acabou com a ala, ele não desistiu. E depois adoeceu, e não me deixou abrir aquela porta.",
+  "note": "",
+  "dur": 8.189
+ },
+ {
+  "i": 84,
+  "t": 5334.0,
+  "end": 5340.346,
+  "who": "INÊS",
+  "text": "Então ele não me pediu para avisar quando o céu estivesse inteiro. Pediu para o acabar.",
+  "note": "",
+  "dur": 6.346
+ },
+ {
+  "i": 85,
+  "t": 5344.0,
+  "end": 5346.296,
+  "who": "MARTA",
+  "text": "Pediu-te para o acabares.",
+  "note": "",
+  "dur": 2.296
+ },
+ {
+  "i": 86,
+  "t": 5420.0,
+  "end": 5424.832,
+  "who": "DAMIÃO",
+  "text": "Oito anos, Aurora. Oito anos a olhar para esta porta.",
+  "note": "Na Ala Nascente, com lanternas.",
+  "dur": 4.832
+ },
+ {
+  "i": 87,
+  "t": 5430.0,
+  "end": 5434.138,
+  "who": "AURORA",
+  "text": "Faltava sempre o horizonte. Então temos de o ir buscar.",
+  "note": "",
+  "dur": 4.138
+ },
+ {
+  "i": 88,
+  "t": 6450.0,
+  "end": 6454.647,
+  "who": "TOMÁS",
+  "text": "Inês! Volta! Não se resolve nada no meio da neve!",
+  "note": "No trilho dos pinheiros, com lanterna.",
+  "dur": 4.647
+ },
+ {
+  "i": 89,
+  "t": 6466.0,
+  "end": 6469.132,
+  "who": "INÊS",
+  "text": "O que é que se faz quando o céu está inteiro?",
+  "note": "A gritar contra o vento.",
+  "dur": 3.132
+ },
+ {
+  "i": 90,
+  "t": 6474.0,
+  "end": 6478.254,
+  "who": "TOMÁS",
+  "text": "Fica-se! Às vezes é a única coisa que falta fazer!",
+  "note": "",
+  "dur": 4.254
+ },
+ {
+  "i": 91,
+  "t": 6486.0,
+  "end": 6486.796,
+  "who": "INÊS",
+  "text": "Fica-se...",
+  "note": "Mais baixo, para si mesma.",
+  "dur": 0.796
+ },
+ {
+  "i": 92,
+  "t": 6905.0,
+  "end": 6908.062,
+  "who": "RUI",
+  "text": "Ainda não. Falta o horizonte.",
+  "note": "Voz interior, durante o push-in em Inês.",
+  "dur": 3.062
+ },
+ {
+  "i": 93,
+  "t": 7070.0,
+  "end": 7073.248,
+  "who": "TOMÁS",
+  "text": "Está tudo bem. Estamos os dois aqui.",
+  "note": "Junto à porta das termas.",
+  "dur": 3.248
+ },
+ {
+  "i": 94,
+  "t": 7096.0,
+  "end": 7098.195,
+  "who": "MARTA",
+  "text": "Vem. Ele deixou-te isto.",
+  "note": "A abrir a porta da Ala Nascente.",
+  "dur": 2.195
+ },
+ {
+  "i": 95,
+  "t": 7206.0,
+  "end": 7213.294,
+  "who": "AURORA",
+  "text": "Não falta nenhuma peça. Isto não projecta o horizonte porque o horizonte não se fabrica. Tem de ser visto.",
+  "note": "Na Sala do Céu Inteiro.",
+  "dur": 7.294
+ },
+ {
+  "i": 96,
+  "t": 7222.0,
+  "end": 7227.664,
+  "who": "DAMIÃO",
+  "text": "Então vamos vê-lo. Todos. Ao nascer do sol, no miradouro.",
+  "note": "",
+  "dur": 5.664
+ },
+ {
+  "i": 97,
+  "t": 7244.0,
+  "end": 7252.323,
+  "who": "HEITOR",
+  "text": "Está aqui a minha assinatura. A ala fica para a estância. Com uma condição: o nome dele na porta.",
+  "note": "",
+  "dur": 8.323
+ },
+ {
+  "i": 98,
+  "t": 7256.0,
+  "end": 7257.509,
+  "who": "MARTA",
+  "text": "Rui. Aceito.",
+  "note": "",
+  "dur": 1.509
+ },
+ {
+  "i": 99,
+  "t": 7264.0,
+  "end": 7270.011,
+  "who": "HEITOR",
+  "text": "Não é caridade, Marta. É o meu último movimento. E quero fazê-lo bem.",
+  "note": "",
+  "dur": 6.011
+ },
+ {
+  "i": 100,
+  "t": 7276.0,
+  "end": 7279.25,
+  "who": "MARTA",
+  "text": "É por isso que o Imperador às vezes acerta.",
+  "note": "",
+  "dur": 3.25
+ },
+ {
+  "i": 101,
+  "t": 7296.0,
+  "end": 7299.875,
+  "who": "OLÍVIA",
+  "text": "A Justiça outra vez. Perdoo-me. Finalmente.",
+  "note": "",
+  "dur": 3.875
+ },
+ {
+  "i": 102,
+  "t": 7306.0,
+  "end": 7310.075,
+  "who": "MARTA",
+  "text": "A Justiça sem misericórdia é só uma prisão bonita.",
+  "note": "",
+  "dur": 4.075
+ },
+ {
+  "i": 103,
+  "t": 7322.0,
+  "end": 7326.804,
+  "who": "CLARA",
+  "text": "Vamos casar ao amanhecer. No miradouro. Se a senhora nos casar.",
+  "note": "",
+  "dur": 4.804
+ },
+ {
+  "i": 104,
+  "t": 7332.0,
+  "end": 7336.838,
+  "who": "MARTA",
+  "text": "Eu leio cartas, não casamentos. Mas levo as velas.",
+  "note": "",
+  "dur": 4.838
+ },
+ {
+  "i": 105,
+  "t": 7344.0,
+  "end": 7345.259,
+  "who": "MIGUEL",
+  "text": "E se chover?",
+  "note": "",
+  "dur": 1.259
+ },
+ {
+  "i": 106,
+  "t": 7348.0,
+  "end": 7350.249,
+  "who": "CLARA",
+  "text": "Não chove. A senhora leu.",
+  "note": "",
+  "dur": 2.249
+ },
+ {
+  "i": 107,
+  "t": 7372.0,
+  "end": 7379.78,
+  "who": "ARTUR",
+  "text": "Aurora, este mapa é teu. Foi o primeiro que tive. O céu não se guarda: passa-se.",
+  "note": "A entregar o mapa celeste de criança.",
+  "dur": 7.78
+ },
+ {
+  "i": 108,
+  "t": 7384.0,
+  "end": 7388.3,
+  "who": "AURORA",
+  "text": "Eu sei. Vou apontar o telescópio para onde ainda não há nome.",
+  "note": "",
+  "dur": 4.3
+ },
+ {
+  "i": 109,
+  "t": 7400.0,
+  "end": 7406.456,
+  "who": "LÍDIA",
+  "text": "Tirei a fotografia. O céu inteiro reflectido na piscina. É para a senhora, Inês.",
+  "note": "",
+  "dur": 6.456
+ },
+ {
+  "i": 110,
+  "t": 7408.0,
+  "end": 7410.496,
+  "who": "INÊS",
+  "text": "É a coisa mais bonita que já vi.",
+  "note": "",
+  "dur": 2.496
+ },
+ {
+  "i": 111,
+  "t": 7414.0,
+  "end": 7416.739,
+  "who": "LÍDIA",
+  "text": "Não é minha. Eu só estava lá.",
+  "note": "",
+  "dur": 2.739
+ },
+ {
+  "i": 112,
+  "t": 7536.0,
+  "end": 7545.486,
+  "who": "MARTA",
+  "text": "O mapa é teu. A carta também. Amanhã, antes do sol, faz-se o que se faz com os mapas que já não precisam de nos guiar.",
+  "note": "",
+  "dur": 9.486
+ },
+ {
+  "i": 113,
+  "t": 7550.0,
+  "end": 7551.056,
+  "who": "INÊS",
+  "text": "Queimá-lo?",
+  "note": "",
+  "dur": 1.056
+ },
+ {
+  "i": 114,
+  "t": 7554.0,
+  "end": 7555.59,
+  "who": "MARTA",
+  "text": "Devolvê-lo ao céu.",
+  "note": "",
+  "dur": 1.59
+ },
+ {
+  "i": 115,
+  "t": 7560.0,
+  "end": 7563.242,
+  "who": "MARTA",
+  "text": "Toma. É a chave da Sala do Céu Inteiro.",
+  "note": "",
+  "dur": 3.242
+ },
+ {
+  "i": 116,
+  "t": 8420.0,
+  "end": 8424.184,
+  "who": "SALOMÉ",
+  "text": "Vamos! Antes que o sol se lembre de nascer sem nós!",
+  "note": "No trilho, com lanternas.",
+  "dur": 4.184
+ },
+ {
+  "i": 117,
+  "t": 8436.0,
+  "end": 8439.323,
+  "who": "TOMÁS",
+  "text": "Cuidado com o gelo. Dê-me a mão, Inês.",
+  "note": "",
+  "dur": 3.323
+ },
+ {
+  "i": 118,
+  "t": 8444.0,
+  "end": 8446.432,
+  "who": "INÊS",
+  "text": "Consigo. Mas obrigada.",
+  "note": "",
+  "dur": 2.432
+ },
+ {
+  "i": 119,
+  "t": 8485.0,
+  "end": 8494.786,
+  "who": "MARTA",
+  "text": "O ascendente muda a cada duas horas. O dele era Virgem. O teu também. Durante duas horas por dia vocês são a mesma porta.",
+  "note": "No miradouro, junto ao braseiro.",
+  "dur": 9.786
+ },
+ {
+  "i": 120,
+  "t": 8500.0,
+  "end": 8502.906,
+  "who": "INÊS",
+  "text": "Por isso é que ele dizia que eu era igual a ele.",
+  "note": "",
+  "dur": 2.906
+ },
+ {
+  "i": 121,
+  "t": 8506.0,
+  "end": 8508.346,
+  "who": "MARTA",
+  "text": "Ele dizia. E tinha razão.",
+  "note": "",
+  "dur": 2.346
+ },
+ {
+  "i": 122,
+  "t": 8530.0,
+  "end": 8532.878,
+  "who": "INÊS",
+  "text": "Adeus, Rui. Está inteiro.",
+  "note": "O mapa a arder no braseiro.",
+  "dur": 2.878
+ },
+ {
+  "i": 123,
+  "t": 8538.0,
+  "end": 8539.536,
+  "who": "RUI",
+  "text": "Está inteiro.",
+  "note": "Voz interior.",
+  "dur": 1.536
+ },
+ {
+  "i": 124,
+  "t": 8584.0,
+  "end": 8585.721,
+  "who": "AURORA",
+  "text": "Olhem! O sol!",
+  "note": "O primeiro raio sobre o mar de nuvens.",
+  "dur": 1.721
+ },
+ {
+  "i": 125,
+  "t": 8604.0,
+  "end": 8606.507,
+  "who": "ARTUR",
+  "text": "O sol! Olhem o sol!",
+  "note": "",
+  "dur": 2.507
+ },
+ {
+  "i": 126,
+  "t": 8620.0,
+  "end": 8623.585,
+  "who": "CLARA",
+  "text": "Miguel. Sim. Para sempre, outra vez.",
+  "note": "",
+  "dur": 3.585
+ },
+ {
+  "i": 127,
+  "t": 8628.0,
+  "end": 8630.432,
+  "who": "MIGUEL",
+  "text": "Para sempre, outra vez.",
+  "note": "",
+  "dur": 2.432
+ },
+ {
+  "i": 128,
+  "t": 8660.0,
+  "end": 8663.386,
+  "who": "SALOMÉ",
+  "text": "Nunca vi um sol assim. Nem em criança.",
+  "note": "",
+  "dur": 3.386
+ },
+ {
+  "i": 129,
+  "t": 8668.0,
+  "end": 8671.467,
+  "who": "BEATRIZ",
+  "text": "Chore, Salomé. Faz bem à pele.",
+  "note": "",
+  "dur": 3.467
+ },
+ {
+  "i": 130,
+  "t": 8680.0,
+  "end": 8683.323,
+  "who": "SALOMÉ",
+  "text": "Cale-se, Beatriz. Estou a comover-me.",
+  "note": "",
+  "dur": 3.323
+ },
+ {
+  "i": 131,
+  "t": 9548.0,
+  "end": 9549.259,
+  "who": "RUI",
+  "text": "Obrigado.",
+  "note": "Voz interior, durante o push-in de Inês.",
+  "dur": 1.259
+ },
+ {
+  "i": 132,
+  "t": 9590.0,
+  "end": 9590.877,
+  "who": "INÊS",
+  "text": "Está.",
+  "note": "Sussurra ao sair do céu interior.",
+  "dur": 0.877
+ },
+ {
+  "i": 133,
+  "t": 9610.0,
+  "end": 9618.445,
+  "who": "AURORA",
+  "text": "Projectores a postos. Isto é o nascer do sol do miradouro, gravado há vinte minutos. O céu inteiro. Com horizonte.",
+  "note": "Sala do Céu Inteiro.",
+  "dur": 8.445
+ },
+ {
+  "i": 134,
+  "t": 9622.0,
+  "end": 9626.589,
+  "who": "AURORA",
+  "text": "Apontem para baixo. Vejam o sol lá em baixo, no centro.",
+  "note": "",
+  "dur": 4.589
+ },
+ {
+  "i": 135,
+  "t": 9630.0,
+  "end": 9634.224,
+  "who": "MARTA",
+  "text": "Está aberta. A Sala do Céu Inteiro está aberta.",
+  "note": "",
+  "dur": 4.224
+ },
+ {
+  "i": 136,
+  "t": 9640.0,
+  "end": 9644.709,
+  "who": "DAMIÃO",
+  "text": "Trinta anos, Marta. E valeu a pena esperar por este.",
+  "note": "",
+  "dur": 4.709
+ },
+ {
+  "i": 137,
+  "t": 9650.0,
+  "end": 9653.726,
+  "who": "MARTA",
+  "text": "Oito. Os trinta foram os que eu esperei por ti.",
+  "note": "",
+  "dur": 3.726
+ },
+ {
+  "i": 138,
+  "t": 9680.0,
+  "end": 9682.161,
+  "who": "INÊS",
+  "text": "Obrigada. Por tudo.",
+  "note": "A Marta, junto ao nome de Rui na porta.",
+  "dur": 2.161
+ },
+ {
+  "i": 139,
+  "t": 9688.0,
+  "end": 9692.35,
+  "who": "MARTA",
+  "text": "Não me agradeças. Ele é que te conhecia antes de mim.",
+  "note": "",
+  "dur": 4.35
+ },
+ {
+  "i": 140,
+  "t": 9820.0,
+  "end": 9826.046,
+  "who": "HEITOR",
+  "text": "Se um dia quiserem vender, já sabem. Brincadeira. Cuide da porta.",
+  "note": "Partida dos hóspedes.",
+  "dur": 6.046
+ },
+ {
+  "i": 141,
+  "t": 9830.0,
+  "end": 9833.881,
+  "who": "MARTA",
+  "text": "Cuido. E o senhor volte para ler o que se mede.",
+  "note": "",
+  "dur": 3.881
+ },
+ {
+  "i": 142,
+  "t": 9838.0,
+  "end": 9840.172,
+  "who": "HEITOR",
+  "text": "Volto. Prometo.",
+  "note": "",
+  "dur": 2.172
+ },
+ {
+  "i": 143,
+  "t": 9852.0,
+  "end": 9855.248,
+  "who": "OLÍVIA",
+  "text": "Volto no próximo solstício. Sem toga.",
+  "note": "",
+  "dur": 3.248
+ },
+ {
+  "i": 144,
+  "t": 9858.0,
+  "end": 9860.621,
+  "who": "MARTA",
+  "text": "E sem juiz. Só a senhora.",
+  "note": "",
+  "dur": 2.621
+ },
+ {
+  "i": 145,
+  "t": 9870.0,
+  "end": 9873.167,
+  "who": "LÍDIA",
+  "text": "Levo o céu comigo. Está na máquina.",
+  "note": "",
+  "dur": 3.167
+ },
+ {
+  "i": 146,
+  "t": 9876.0,
+  "end": 9879.224,
+  "who": "INÊS",
+  "text": "Manda-me uma. Das que não se explicam.",
+  "note": "",
+  "dur": 3.224
+ },
+ {
+  "i": 147,
+  "t": 9910.0,
+  "end": 9915.132,
+  "who": "ARTUR",
+  "text": "Aurora: aponta esse telescópio para onde ainda não há nome.",
+  "note": "",
+  "dur": 5.132
+ },
+ {
+  "i": 148,
+  "t": 9916.0,
+  "end": 9921.15,
+  "who": "AURORA",
+  "text": "Prometido, professor. E o seu mapa fica aqui, na parede do arquivo.",
+  "note": "",
+  "dur": 5.15
+ },
+ {
+  "i": 149,
+  "t": 9930.0,
+  "end": 9933.837,
+  "who": "ARTUR",
+  "text": "Então já não preciso de o procurar em lado nenhum.",
+  "note": "",
+  "dur": 3.837
+ },
+ {
+  "i": 150,
+  "t": 10180.0,
+  "end": 10181.028,
+  "who": "TOMÁS",
+  "text": "E agora?",
+  "note": "Na piscina, com Inês, ao sol de inverno.",
+  "dur": 1.028
+ },
+ {
+  "i": 151,
+  "t": 10187.0,
+  "end": 10190.12,
+  "who": "INÊS",
+  "text": "Agora fico. Até ao próximo céu.",
+  "note": "",
+  "dur": 3.12
+ },
+ {
+  "i": 152,
+  "t": 10196.0,
+  "end": 10198.768,
+  "who": "TOMÁS",
+  "text": "Posso trazer chá todas as manhãs?",
+  "note": "",
+  "dur": 2.768
+ },
+ {
+  "i": 153,
+  "t": 10202.0,
+  "end": 10206.34,
+  "who": "INÊS",
+  "text": "Pode. E uma manta. E o céu, se estiver bom.",
+  "note": "",
+  "dur": 4.34
+ },
+ {
+  "i": 154,
+  "t": 10608.0,
+  "end": 10609.143,
+  "who": "INÊS",
+  "text": "A Estrela.",
+  "note": "Epílogo, um ano depois: Inês lê o tarot a uma nova hóspede.",
+  "dur": 1.143
+ },
+ {
+  "i": 155,
+  "t": 10624.0,
+  "end": 10627.513,
+  "who": "INÊS",
+  "text": "Uma para cada coisa que ainda não sabes dizer.",
+  "note": "",
+  "dur": 3.513
+ },
+ {
+  "i": 156,
+  "t": 10640.0,
+  "end": 10641.866,
+  "who": "MARTA",
+  "text": "E agora já sabes.",
+  "note": "Voz fora de cena, enquanto a câmara recua.",
+  "dur": 1.866
+ },
+ {
+  "i": 157,
+  "t": 10660.0,
+  "end": 10662.831,
+  "who": "INÊS",
+  "text": "Avisa-me quando o céu estiver inteiro.",
+  "note": "Voz interior; último plano antes do título.",
+  "dur": 2.831
+ }
+]

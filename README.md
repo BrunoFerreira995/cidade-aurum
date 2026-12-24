@@ -35,7 +35,8 @@ cidade-aurum/
 ├── README.md · LICENSE (MIT) · .gitignore · cidade-aurum.code-workspace
 ├── .vscode/             tarefas (build, benchmarks, exports), launch (lldb), extensões, settings
 ├── estilo/              análise de estilo (estilo.md + scripts + dados)
-├── roteiros/            roteiros de filmes — ASCENDENTE (longa de 3 h: montanha, spa, astrologia e tarot)
+├── roteiros/            roteiros: ASCENDENTE (longa de 3 h) + ASCENDENTE-DIALOGOS.md (158 falas com timecodes)
+├── audio/               diálogos (dialogos.py), pipeline TTS+Handy (gerar_audios.py), verificacao.json, SRT
 ├── three-anim/          base three.js → MP4
 ├── three-movie/         curta AURUM (12 s)
 ├── three-city/          CIDADE AURUM (10 min, WebGL)

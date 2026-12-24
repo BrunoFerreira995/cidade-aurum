@@ -1,0 +1,1266 @@
+{
+ "0": {
+  "trans": "",
+  "wer_err": 1,
+  "wer_n": 1,
+  "wer_pct": 100.0,
+  "exact": false,
+  "dur": 0.877
+ },
+ "1": {
+  "trans": "Foi a Martha. Ela viu pelo mapa que a senhora chegava ao amanhecer.",
+  "wer_err": 1,
+  "wer_n": 13,
+  "wer_pct": 7.7,
+  "exact": false,
+  "dur": 4.959
+ },
+ "2": {
+  "trans": "Eu não disse a ninguém a que horas chegava.",
+  "wer_err": 0,
+  "wer_n": 9,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.878
+ },
+ "3": {
+  "trans": "Aqui o céu diz, o chá está quente lá dentro.",
+  "wer_err": 0,
+  "wer_n": 10,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.196
+ },
+ "4": {
+  "trans": "Oito estrelas.",
+  "wer_err": 0,
+  "wer_n": 2,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 1.386
+ },
+ "5": {
+  "trans": "Uma para cada coisa que ainda não sabes dizer.",
+  "wer_err": 0,
+  "wer_n": 9,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.633
+ },
+ "6": {
+  "trans": "Oi!",
+  "wer_err": 1,
+  "wer_n": 1,
+  "wer_pct": 100.0,
+  "exact": false,
+  "dur": 0.564
+ },
+ "7": {
+  "trans": "Avisa-me quando o céu estiver inteiro.",
+  "wer_err": 0,
+  "wer_n": 7,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.19
+ },
+ "8": {
+  "trans": "Bem-vindos ao Retiro do Céu inteiro! Esta semana não vamos prever nada. Vamos ler!",
+  "wer_err": 0,
+  "wer_n": 15,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 6.944
+ },
+ "9": {
+  "trans": "E quando é que se fala da minha proposta, Marta?",
+  "wer_err": 0,
+  "wer_n": 10,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.733
+ },
+ "10": {
+  "trans": "ao domingo, depois do solstício. Hoje falamos de céu.",
+  "wer_err": 0,
+  "wer_n": 9,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.829
+ },
+ "11": {
+  "trans": "Eu acredito em coisas que se medem. Mas respeito a tradição.",
+  "wer_err": 0,
+  "wer_n": 11,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.947
+ },
+ "12": {
+  "trans": "E nós respeitamos quem e mede. Venha ler, Sr. Heitor.",
+  "wer_err": 2,
+  "wer_n": 9,
+  "wer_pct": 22.2,
+  "exact": false,
+  "dur": 4.687
+ },
+ "13": {
+  "trans": "Isto é bonito, mas nós viemos decidir se casamos em junho ou se acabamos em janeiro.",
+  "wer_err": 0,
+  "wer_n": 16,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 5.721
+ },
+ "14": {
+  "trans": "Ela diz nós. Eu ainda não disse nada.",
+  "wer_err": 0,
+  "wer_n": 8,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.571
+ },
+ "15": {
+  "trans": "É por isso que os enamorados são duas figuras, e não uma.",
+  "wer_err": 0,
+  "wer_n": 12,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.283
+ },
+ "16": {
+  "trans": "Eu vim para não decidir nada durante uma semana.",
+  "wer_err": 0,
+  "wer_n": 9,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.132
+ },
+ "17": {
+  "trans": "Então começou bem. Aqui as decisões tomam-se sozinhas.",
+  "wer_err": 0,
+  "wer_n": 9,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.726
+ },
+ "18": {
+  "trans": "A senhora sabe que eu passei a vida a olhar para cima?",
+  "wer_err": 0,
+  "wer_n": 12,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.242
+ },
+ "19": {
+  "trans": "Sei. E mesmo assim veio até cá para ver melhor.",
+  "wer_err": 0,
+  "wer_n": 10,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.894
+ },
+ "20": {
+  "trans": "Ouvi dizer que aqui o céu é outro.",
+  "wer_err": 0,
+  "wer_n": 8,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.658
+ },
+ "21": {
+  "trans": "O céu é o mesmo. Aqui é que há menos coisas entre nós e ele.",
+  "wer_err": 0,
+  "wer_n": 15,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.664
+ },
+ "22": {
+  "trans": "Essa porta não se abre. Não desdie o forro.",
+  "wer_err": 2,
+  "wer_n": 9,
+  "wer_pct": 22.2,
+  "exact": false,
+  "dur": 3.884
+ },
+ "23": {
+  "trans": "",
+  "wer_err": 2,
+  "wer_n": 2,
+  "wer_pct": 100.0,
+  "exact": false,
+  "dur": 1.114
+ },
+ "24": {
+  "trans": "da noite e da leitura. Pergunte à senhora Marta.",
+  "wer_err": 2,
+  "wer_n": 9,
+  "wer_pct": 22.2,
+  "exact": false,
+  "dur": 4.172
+ },
+ "25": {
+  "trans": "Oi!",
+  "wer_err": 1,
+  "wer_n": 1,
+  "wer_pct": 100.0,
+  "exact": false,
+  "dur": 0.564
+ },
+ "26": {
+  "trans": "O chá está servido!",
+  "wer_err": 0,
+  "wer_n": 4,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 1.785
+ },
+ "27": {
+  "trans": "30 anos, Marta. E a ala continua fechada.",
+  "wer_err": 1,
+  "wer_n": 8,
+  "wer_pct": 12.5,
+  "exact": false,
+  "dur": 4.409
+ },
+ "28": {
+  "trans": "Damian ou ainda bem que viesse.",
+  "wer_err": 3,
+  "wer_n": 5,
+  "wer_pct": 60.0,
+  "exact": false,
+  "dur": 2.774
+ },
+ "29": {
+  "trans": "Nesta casa lemos o céu e lemos as cartas. Não para saber o que vai acontecer. Para ver o que já está a acontecer.",
+  "wer_err": 0,
+  "wer_n": 24,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 9.598
+ },
+ "30": {
+  "trans": "que as cartas não enchem a barriga a ninguém.",
+  "wer_err": 1,
+  "wer_n": 10,
+  "wer_pct": 10.0,
+  "exact": false,
+  "dur": 3.785
+ },
+ "31": {
+  "trans": "Barta, com todo o respeito. Eu não acredito em nada disto.",
+  "wer_err": 1,
+  "wer_n": 11,
+  "wer_pct": 9.1,
+  "exact": false,
+  "dur": 5.016
+ },
+ "32": {
+  "trans": "Ótimo! Os que não acreditam são os que melhor leem. Olham o CREDIT!",
+  "wer_err": 2,
+  "wer_n": 13,
+  "wer_pct": 15.4,
+  "exact": false,
+  "dur": 5.734
+ },
+ "33": {
+  "trans": "A justiça. Isto quer dizer que sou culpada?",
+  "wer_err": 0,
+  "wer_n": 8,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.307
+ },
+ "34": {
+  "trans": "quer dizer que a senhora é juíza até de si mesma, e que já julgou bastante.",
+  "wer_err": 0,
+  "wer_n": 16,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 5.785
+ },
+ "35": {
+  "trans": "E esta? O imperador. Sou eu, suponho.",
+  "wer_err": 0,
+  "wer_n": 7,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.288
+ },
+ "36": {
+  "trans": "Não é o Senhor que manda na carta, é a carta que manda no Senhor. O imperador é aquele que tem medo de perder.",
+  "wer_err": 0,
+  "wer_n": 24,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 8.216
+ },
+ "37": {
+  "trans": "A lua, eu vivo atrás dela, e nunca encontro.",
+  "wer_err": 1,
+  "wer_n": 10,
+  "wer_pct": 10.0,
+  "exact": false,
+  "dur": 3.918
+ },
+ "38": {
+  "trans": "A lua é o medo. O medo também é uma forma de procurar.",
+  "wer_err": 0,
+  "wer_n": 13,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.109
+ },
+ "39": {
+  "trans": "É do meu irmão. Ele morreu há um ano.",
+  "wer_err": 0,
+  "wer_n": 9,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.959
+ },
+ "40": {
+  "trans": "Rui, sou-e peixes, lua-e escorpião, ascendente-e virgem, um homem que sentia tudo dentro de casa e sorria para fora.",
+  "wer_err": 4,
+  "wer_n": 22,
+  "wer_pct": 18.2,
+  "exact": false,
+  "dur": 9.892
+ },
+ "41": {
+  "trans": "E aí, Esteve aqui? Não esteve?",
+  "wer_err": 2,
+  "wer_n": 5,
+  "wer_pct": 40.0,
+  "exact": false,
+  "dur": 2.484
+ },
+ "42": {
+  "trans": "8 verões. Era o meu melhor aluno.",
+  "wer_err": 1,
+  "wer_n": 7,
+  "wer_pct": 14.3,
+  "exact": false,
+  "dur": 2.971
+ },
+ "43": {
+  "trans": "Ele pediu-me para lhe dizer quando o céu estivesse inteiro. Eu não sei o que isso quer dizer.",
+  "wer_err": 0,
+  "wer_n": 19,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 6.497
+ },
+ "44": {
+  "trans": "Não é ele que precisa de saber, minha querida, és tu.",
+  "wer_err": 0,
+  "wer_n": 11,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.455
+ },
+ "45": {
+  "trans": "A torre não cai por castigo. Cai porque estava a tapar-te o céu. A lua é o medo. O teu, não o dele. E a estrela? A estrela já atendes há dois dias no quarto.",
+  "wer_err": 2,
+  "wer_n": 37,
+  "wer_pct": 5.4,
+  "exact": false,
+  "dur": 12.654
+ },
+ "46": {
+  "trans": "Agora vem e vê-lo o céu!",
+  "wer_err": 3,
+  "wer_n": 5,
+  "wer_pct": 60.0,
+  "exact": false,
+  "dur": 1.927
+ },
+ "47": {
+  "trans": "Avisa-me quando o céu estiver inteiro.",
+  "wer_err": 0,
+  "wer_n": 7,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.19
+ },
+ "48": {
+  "trans": "A água daqui sobe a 42 graus. Dizem que vem do centro da terra. Eu digo que vem do céu. Passa por baixo.",
+  "wer_err": 4,
+  "wer_n": 26,
+  "wer_pct": 15.4,
+  "exact": false,
+  "dur": 9.318
+ },
+ "49": {
+  "trans": "E o Senhor acredita nisso?",
+  "wer_err": 0,
+  "wer_n": 5,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.08
+ },
+ "50": {
+  "trans": "Acredito na água. O resto é conversa.",
+  "wer_err": 0,
+  "wer_n": 7,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.433
+ },
+ "51": {
+  "trans": "Nunca tinha estado num sítio onde se leu o céu.",
+  "wer_err": 1,
+  "wer_n": 10,
+  "wer_pct": 10.0,
+  "exact": false,
+  "dur": 3.513
+ },
+ "52": {
+  "trans": "Também se lê a água. A água não mente.",
+  "wer_err": 0,
+  "wer_n": 9,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.427
+ },
+ "53": {
+  "trans": "Hoje à noite o céu fecha-se. Amanhã, ao nascer do sol, abre-se inteiro.",
+  "wer_err": 0,
+  "wer_n": 15,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 5.791
+ },
+ "54": {
+  "trans": "Solte os ombros! A senhora carrega o mundo ali!",
+  "wer_err": 0,
+  "wer_n": 9,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.895
+ },
+ "55": {
+  "trans": "诉 well",
+  "wer_err": 3,
+  "wer_n": 3,
+  "wer_pct": 100.0,
+  "exact": false,
+  "dur": 1.247
+ },
+ "56": {
+  "trans": "Os mapas pesam mais que o mundo.",
+  "wer_err": 0,
+  "wer_n": 7,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.658
+ },
+ "57": {
+  "trans": "Então, casamos ou não casamos?",
+  "wer_err": 0,
+  "wer_n": 5,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.323
+ },
+ "58": {
+  "trans": "Os enamorados não o prometem e para sempre, prometem escolher outra vez, todos os dias.",
+  "wer_err": 2,
+  "wer_n": 13,
+  "wer_pct": 15.4,
+  "exact": false,
+  "dur": 7.209
+ },
+ "59": {
+  "trans": "",
+  "wer_err": 5,
+  "wer_n": 5,
+  "wer_pct": 100.0,
+  "exact": false,
+  "dur": 1.652
+ },
+ "60": {
+  "trans": "Escolhe. E depois escolhe outra vez.",
+  "wer_err": 0,
+  "wer_n": 6,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.342
+ },
+ "61": {
+  "trans": "Vi o céu inteiro pela primeira vez aos 9 anos, no quintal do Alentejo. Nunca mais deixei de o procurar.",
+  "wer_err": 2,
+  "wer_n": 20,
+  "wer_pct": 10.0,
+  "exact": false,
+  "dur": 8.855
+ },
+ "62": {
+  "trans": "O mundo é isso, saber que a viagem não acaba.",
+  "wer_err": 0,
+  "wer_n": 10,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.715
+ },
+ "63": {
+  "trans": "O projeto sala do céu inteiro. Autora, Rui, isto é do teu irmão, não é?",
+  "wer_err": 3,
+  "wer_n": 14,
+  "wer_pct": 21.4,
+  "exact": false,
+  "dur": 5.924
+ },
+ "64": {
+  "trans": "Onde é que encontraste isso?",
+  "wer_err": 0,
+  "wer_n": 5,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.149
+ },
+ "65": {
+  "trans": "O arquivo. E há uma pecha que salta. O horizonte.",
+  "wer_err": 3,
+  "wer_n": 10,
+  "wer_pct": 30.0,
+  "exact": false,
+  "dur": 4.057
+ },
+ "66": {
+  "trans": "Isto é bonito, Marta, mas não se paga. Tenho uma proposta para a ala fechada e para o resto.",
+  "wer_err": 0,
+  "wer_n": 19,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 7.329
+ },
+ "67": {
+  "trans": "A ala não está vinda. Ainda não está acabada.",
+  "wer_err": 2,
+  "wer_n": 10,
+  "wer_pct": 20.0,
+  "exact": false,
+  "dur": 4.109
+ },
+ "68": {
+  "trans": "não está acabada há oito anos.",
+  "wer_err": 0,
+  "wer_n": 6,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.519
+ },
+ "69": {
+  "trans": "Por isso é que não está à venda.",
+  "wer_err": 0,
+  "wer_n": 8,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.322
+ },
+ "70": {
+  "trans": "Chega para as luzes! Para as caldeiras, não!",
+  "wer_err": 0,
+  "wer_n": 8,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.265
+ },
+ "71": {
+  "trans": "Com esta neve ninguém sai. Está tudo fechado lá fora.",
+  "wer_err": 0,
+  "wer_n": 10,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.375
+ },
+ "72": {
+  "trans": "Então fique junto às velas. A noite mais escura é a que traz as perguntas.",
+  "wer_err": 1,
+  "wer_n": 15,
+  "wer_pct": 6.7,
+  "exact": false,
+  "dur": 6.038
+ },
+ "73": {
+  "trans": "A senhora já não me está a ler, está a me devolver o espelho.",
+  "wer_err": 2,
+  "wer_n": 14,
+  "wer_pct": 14.3,
+  "exact": false,
+  "dur": 3.957
+ },
+ "74": {
+  "trans": "E o que é que o espelho mostra?",
+  "wer_err": 0,
+  "wer_n": 8,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.365
+ },
+ "75": {
+  "trans": "que eu já decidi, só não tive coragem de assinar.",
+  "wer_err": 0,
+  "wer_n": 10,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.727
+ },
+ "76": {
+  "trans": "A coragem também se tira como uma carta.",
+  "wer_err": 0,
+  "wer_n": 8,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.123
+ },
+ "77": {
+  "trans": "A minha empresa está falida. Comprar esta estância é o meu último movimento.",
+  "wer_err": 0,
+  "wer_n": 13,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 5.722
+ },
+ "78": {
+  "trans": "ou o primeiro.",
+  "wer_err": 0,
+  "wer_n": 3,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 1.194
+ },
+ "79": {
+  "trans": "A torre... a minha torre já caiu. Só quero uma fotografia que preste.",
+  "wer_err": 0,
+  "wer_n": 13,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 5.514
+ },
+ "80": {
+  "trans": "Então já estás livre para atirar.",
+  "wer_err": 2,
+  "wer_n": 7,
+  "wer_pct": 28.6,
+  "exact": false,
+  "dur": 2.764
+ },
+ "81": {
+  "trans": "E aí, Esteve aqui? Não esteve?",
+  "wer_err": 2,
+  "wer_n": 5,
+  "wer_pct": 40.0,
+  "exact": false,
+  "dur": 2.484
+ },
+ "82": {
+  "trans": "8 verões. Era o meu melhor aluno. Era ele que tinha posto o projeto a funcionar.",
+  "wer_err": 2,
+  "wer_n": 16,
+  "wer_pct": 12.5,
+  "exact": false,
+  "dur": 6.523
+ },
+ "83": {
+  "trans": "Quando o fogo acabou com a ala, ele não o desistiu. E depois adoiceu, e não me deixou abrir aquela porta.",
+  "wer_err": 2,
+  "wer_n": 20,
+  "wer_pct": 10.0,
+  "exact": false,
+  "dur": 8.189
+ },
+ "84": {
+  "trans": "Então ele não me pediu para avisar quando o céu estivesse inteiro. Pediu para o acabar.",
+  "wer_err": 0,
+  "wer_n": 16,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 6.346
+ },
+ "85": {
+  "trans": "Pediu-te para o Akabares.",
+  "wer_err": 1,
+  "wer_n": 5,
+  "wer_pct": 20.0,
+  "exact": false,
+  "dur": 2.296
+ },
+ "86": {
+  "trans": "8 anos agora. 8 anos a olhar para esta porta.",
+  "wer_err": 3,
+  "wer_n": 10,
+  "wer_pct": 30.0,
+  "exact": false,
+  "dur": 4.832
+ },
+ "87": {
+  "trans": "faltava sempre horizonte. Então temos de ir buscar.",
+  "wer_err": 2,
+  "wer_n": 10,
+  "wer_pct": 20.0,
+  "exact": false,
+  "dur": 4.138
+ },
+ "88": {
+  "trans": "Inês, volta! Não se resolve nada no meio da neve!",
+  "wer_err": 0,
+  "wer_n": 10,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.647
+ },
+ "89": {
+  "trans": "O que é que se faz quando o céu está inteiro?",
+  "wer_err": 0,
+  "wer_n": 11,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.132
+ },
+ "90": {
+  "trans": "Fica-se! Às vezes é a única coisa que falta fazer!",
+  "wer_err": 0,
+  "wer_n": 11,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.254
+ },
+ "91": {
+  "trans": "",
+  "wer_err": 2,
+  "wer_n": 2,
+  "wer_pct": 100.0,
+  "exact": false,
+  "dur": 0.796
+ },
+ "92": {
+  "trans": "Ainda não. Falta horizonte.",
+  "wer_err": 1,
+  "wer_n": 5,
+  "wer_pct": 20.0,
+  "exact": false,
+  "dur": 3.062
+ },
+ "93": {
+  "trans": "Está tudo bem. Estamos os dois aqui.",
+  "wer_err": 0,
+  "wer_n": 7,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.248
+ },
+ "94": {
+  "trans": "Vem, ele deixou-te isto.",
+  "wer_err": 0,
+  "wer_n": 5,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.195
+ },
+ "95": {
+  "trans": "Não falta nenhuma peça. Isto não projeta o horizonte porque o horizonte não se fabrica. Tem de ser visto.",
+  "wer_err": 1,
+  "wer_n": 19,
+  "wer_pct": 5.3,
+  "exact": false,
+  "dur": 7.294
+ },
+ "96": {
+  "trans": "Então vamos vê-lo! Todos! Ao nascer do Sol, eu me adoro!",
+  "wer_err": 3,
+  "wer_n": 11,
+  "wer_pct": 27.3,
+  "exact": false,
+  "dur": 5.664
+ },
+ "97": {
+  "trans": "Está aqui a minha assinatura. A ala fica para a estância. Com uma condição. O nome dele na porta.",
+  "wer_err": 0,
+  "wer_n": 19,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 8.323
+ },
+ "98": {
+  "trans": "Rui, aceito.",
+  "wer_err": 0,
+  "wer_n": 2,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 1.509
+ },
+ "99": {
+  "trans": "Não é caridade, Bartha. É o meu último movimento. E quero fazê-lo bem.",
+  "wer_err": 1,
+  "wer_n": 14,
+  "wer_pct": 7.1,
+  "exact": false,
+  "dur": 6.011
+ },
+ "100": {
+  "trans": "É por isso que o imperador às vezes acerta.",
+  "wer_err": 0,
+  "wer_n": 9,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.25
+ },
+ "101": {
+  "trans": "A justiça outra vez. Perdoe-me, finalmente.",
+  "wer_err": 1,
+  "wer_n": 7,
+  "wer_pct": 14.3,
+  "exact": false,
+  "dur": 3.875
+ },
+ "102": {
+  "trans": "A justiça sem misericórdia é só uma prisão ou bonita.",
+  "wer_err": 1,
+  "wer_n": 9,
+  "wer_pct": 11.1,
+  "exact": false,
+  "dur": 4.075
+ },
+ "103": {
+  "trans": "Vamos casar ao amanhecer, no Miradouro, se a Senhora nos casar.",
+  "wer_err": 0,
+  "wer_n": 11,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.804
+ },
+ "104": {
+  "trans": "Eu leio cartas, não o casamentos, mas levo as velas.",
+  "wer_err": 1,
+  "wer_n": 9,
+  "wer_pct": 11.1,
+  "exact": false,
+  "dur": 4.838
+ },
+ "105": {
+  "trans": "",
+  "wer_err": 3,
+  "wer_n": 3,
+  "wer_pct": 100.0,
+  "exact": false,
+  "dur": 1.259
+ },
+ "106": {
+  "trans": "Não chove, a senhora leu.",
+  "wer_err": 0,
+  "wer_n": 5,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.249
+ },
+ "107": {
+  "trans": "Agora, este mapa é teu. Foi o primeiro que tive. O céu não se guarda. Passa-se.",
+  "wer_err": 1,
+  "wer_n": 17,
+  "wer_pct": 5.9,
+  "exact": false,
+  "dur": 7.78
+ },
+ "108": {
+  "trans": "Eu sei! Vou apontar o telescópio para onde ainda não há nome!",
+  "wer_err": 0,
+  "wer_n": 12,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.3
+ },
+ "109": {
+  "trans": "Tirei a fotografia. O céu inteiro reflectido na piscina. É para a senhora Inês.",
+  "wer_err": 0,
+  "wer_n": 14,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 6.456
+ },
+ "110": {
+  "trans": "é a coisa mais bonita que já vi.",
+  "wer_err": 0,
+  "wer_n": 8,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.496
+ },
+ "111": {
+  "trans": "Não é minha. Eu só estava lá.",
+  "wer_err": 0,
+  "wer_n": 7,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.739
+ },
+ "112": {
+  "trans": "O mapa é teu. A carta também. Amanhã, antes do sol, faça o que se faz com os mapas que já não precisam de nos guiar.",
+  "wer_err": 2,
+  "wer_n": 27,
+  "wer_pct": 7.4,
+  "exact": false,
+  "dur": 9.486
+ },
+ "113": {
+  "trans": "Quem maluco?",
+  "wer_err": 2,
+  "wer_n": 2,
+  "wer_pct": 100.0,
+  "exact": false,
+  "dur": 1.056
+ },
+ "114": {
+  "trans": "Devolvê-lo ao céu.",
+  "wer_err": 0,
+  "wer_n": 4,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 1.59
+ },
+ "115": {
+  "trans": "Toma! É a chave da sala do céu inteiro.",
+  "wer_err": 0,
+  "wer_n": 9,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.242
+ },
+ "116": {
+  "trans": "Vamos, antes que o sol se lembre de nascer sem nós.",
+  "wer_err": 0,
+  "wer_n": 11,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.184
+ },
+ "117": {
+  "trans": "Cuidado com o gelo. Dê-me a mão, Inés.",
+  "wer_err": 0,
+  "wer_n": 9,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.323
+ },
+ "118": {
+  "trans": "consigo. Mas obrigada.",
+  "wer_err": 0,
+  "wer_n": 3,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.432
+ },
+ "119": {
+  "trans": "O ascendente muda a cada duas horas. Ou dele era virgem. Ou teu também. Durante duas horas por dia você sanou a mesma porta.",
+  "wer_err": 4,
+  "wer_n": 24,
+  "wer_pct": 16.7,
+  "exact": false,
+  "dur": 9.786
+ },
+ "120": {
+  "trans": "Por isso é que ele dizia que eu era igual a ele.",
+  "wer_err": 0,
+  "wer_n": 12,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.906
+ },
+ "121": {
+  "trans": "Ele dizia, e tinha razão.",
+  "wer_err": 0,
+  "wer_n": 5,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.346
+ },
+ "122": {
+  "trans": "Adeus, Rui. Está inteiro.",
+  "wer_err": 0,
+  "wer_n": 4,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.878
+ },
+ "123": {
+  "trans": "Está inteiro.",
+  "wer_err": 0,
+  "wer_n": 2,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 1.536
+ },
+ "124": {
+  "trans": "Okay.的时候",
+  "wer_err": 3,
+  "wer_n": 3,
+  "wer_pct": 100.0,
+  "exact": false,
+  "dur": 1.721
+ },
+ "125": {
+  "trans": "O sol! Olhem o sol!",
+  "wer_err": 0,
+  "wer_n": 5,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.507
+ },
+ "126": {
+  "trans": "Miguel, sim! Para sempre, outra vez!",
+  "wer_err": 0,
+  "wer_n": 6,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.585
+ },
+ "127": {
+  "trans": "para sempre, outra vez.",
+  "wer_err": 0,
+  "wer_n": 4,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.432
+ },
+ "128": {
+  "trans": "Nunca vi um sol assim... nem criança.",
+  "wer_err": 1,
+  "wer_n": 8,
+  "wer_pct": 12.5,
+  "exact": false,
+  "dur": 3.386
+ },
+ "129": {
+  "trans": "Sorry, Salomé. Faz bem a pele.",
+  "wer_err": 1,
+  "wer_n": 6,
+  "wer_pct": 16.7,
+  "exact": false,
+  "dur": 3.467
+ },
+ "130": {
+  "trans": "Cala-se, Beatriz. Esto vai comover-me.",
+  "wer_err": 3,
+  "wer_n": 7,
+  "wer_pct": 42.9,
+  "exact": false,
+  "dur": 3.323
+ },
+ "131": {
+  "trans": "Obrigado.",
+  "wer_err": 0,
+  "wer_n": 1,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 1.259
+ },
+ "132": {
+  "trans": "Está!",
+  "wer_err": 0,
+  "wer_n": 1,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 0.877
+ },
+ "133": {
+  "trans": "projectores apostos. Isto é o nascer do som do meado ouro, gravado há 20 minutos. O céu inteiro. Corizonte.",
+  "wer_err": 8,
+  "wer_n": 20,
+  "wer_pct": 40.0,
+  "exact": false,
+  "dur": 8.445
+ },
+ "134": {
+  "trans": "Apontem para baixo. Vejam o sol lá embaixo, no centro.",
+  "wer_err": 2,
+  "wer_n": 11,
+  "wer_pct": 18.2,
+  "exact": false,
+  "dur": 4.589
+ },
+ "135": {
+  "trans": "Está aberta! A sala do céu inteiro está aberta!",
+  "wer_err": 0,
+  "wer_n": 9,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.224
+ },
+ "136": {
+  "trans": "30 anos, Marta. E valeu a pena esperar por este.",
+  "wer_err": 1,
+  "wer_n": 10,
+  "wer_pct": 10.0,
+  "exact": false,
+  "dur": 4.709
+ },
+ "137": {
+  "trans": "8. Os 30 foram os que eu esperei por ti.",
+  "wer_err": 2,
+  "wer_n": 10,
+  "wer_pct": 20.0,
+  "exact": false,
+  "dur": 3.726
+ },
+ "138": {
+  "trans": "Obrigada... por tudo.",
+  "wer_err": 0,
+  "wer_n": 3,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.161
+ },
+ "139": {
+  "trans": "Não me agradeças. Ele é que te conhecia antes de mim.",
+  "wer_err": 0,
+  "wer_n": 11,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 4.35
+ },
+ "140": {
+  "trans": "Se um dia quiserem vender, já sabem. Brincadeira. Cuide da porta.",
+  "wer_err": 0,
+  "wer_n": 11,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 6.046
+ },
+ "141": {
+  "trans": "Cuido! E o Senhor volte para ler o que se mede.",
+  "wer_err": 0,
+  "wer_n": 11,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.881
+ },
+ "142": {
+  "trans": "Volto. Prometo.",
+  "wer_err": 0,
+  "wer_n": 2,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.172
+ },
+ "143": {
+  "trans": "Volto no próximo solstício. Sem toga.",
+  "wer_err": 0,
+  "wer_n": 6,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.248
+ },
+ "144": {
+  "trans": "e sem juiz, só a senhora.",
+  "wer_err": 0,
+  "wer_n": 6,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.621
+ },
+ "145": {
+  "trans": "Leva o seu comigo. Está na máquina.",
+  "wer_err": 2,
+  "wer_n": 7,
+  "wer_pct": 28.6,
+  "exact": false,
+  "dur": 3.167
+ },
+ "146": {
+  "trans": "Manda-me uma! Das que não se explicam!",
+  "wer_err": 0,
+  "wer_n": 8,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.224
+ },
+ "147": {
+  "trans": "Agora, aponta esse telescópio para onde ainda não há nome.",
+  "wer_err": 1,
+  "wer_n": 10,
+  "wer_pct": 10.0,
+  "exact": false,
+  "dur": 5.132
+ },
+ "148": {
+  "trans": "Prometido, professor. E o seu mapa fica aqui, na parede do arquivo.",
+  "wer_err": 0,
+  "wer_n": 12,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 5.15
+ },
+ "149": {
+  "trans": "Então já não preciso de procurar em lado nenhum.",
+  "wer_err": 1,
+  "wer_n": 10,
+  "wer_pct": 10.0,
+  "exact": false,
+  "dur": 3.837
+ },
+ "150": {
+  "trans": "E agora...",
+  "wer_err": 0,
+  "wer_n": 2,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 1.028
+ },
+ "151": {
+  "trans": "Agora fico. Até o próximo céu.",
+  "wer_err": 1,
+  "wer_n": 6,
+  "wer_pct": 16.7,
+  "exact": false,
+  "dur": 3.12
+ },
+ "152": {
+  "trans": "posso trazer já todas as manhãs?",
+  "wer_err": 1,
+  "wer_n": 6,
+  "wer_pct": 16.7,
+  "exact": false,
+  "dur": 2.768
+ },
+ "153": {
+  "trans": "Pode! E uma manta! E o seu, se estiver bom!",
+  "wer_err": 1,
+  "wer_n": 10,
+  "wer_pct": 10.0,
+  "exact": false,
+  "dur": 4.34
+ },
+ "154": {
+  "trans": "Tchau, tchau!",
+  "wer_err": 2,
+  "wer_n": 2,
+  "wer_pct": 100.0,
+  "exact": false,
+  "dur": 1.143
+ },
+ "155": {
+  "trans": "Uma para cada coisa que ainda não sabes dizer.",
+  "wer_err": 0,
+  "wer_n": 9,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 3.513
+ },
+ "156": {
+  "trans": "E agora já sabes.",
+  "wer_err": 0,
+  "wer_n": 4,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 1.866
+ },
+ "157": {
+  "trans": "Avisa-me quando o céu estiver inteiro.",
+  "wer_err": 0,
+  "wer_n": 7,
+  "wer_pct": 0.0,
+  "exact": true,
+  "dur": 2.831
+ }
+}

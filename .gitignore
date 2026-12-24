@@ -19,3 +19,17 @@ three-city/out/*.log
 **/out/qa*.mp4
 **/out/aurum-fast.mp4
 **/out/aurum.gif
+
+# ASCENDENTE — áudio: ficheiros grandes/intermédios não versionados (ver README)
+out/*.mp3
+out/*.mp4
+out/*.wav
+audio/lines/
+audio/lines16/
+audio/tmp/
+audio/models/
+audio/run.log
+audio/dialogos-full.wav
+
+__pycache__/
+*.pyc

@@ -1,0 +1,632 @@
+1
+00:00:09,000 --> 00:00:10,027
+TOMÁS: Inês.
+
+2
+00:00:11,000 --> 00:00:16,109
+TOMÁS: Foi a Marta. Ela viu pelo mapa que a senhora chegava ao amanhecer.
+
+3
+00:00:16,109 --> 00:00:19,137
+INÊS: Eu não disse a ninguém a que horas chegava.
+
+4
+00:00:19,137 --> 00:00:23,482
+TOMÁS: Aqui o céu diz. O chá está quente lá dentro.
+
+5
+00:00:23,482 --> 00:00:25,018
+INÊS: Oito estrelas.
+
+6
+00:00:25,018 --> 00:00:28,801
+MARTA: Uma para cada coisa que ainda não sabes dizer.
+
+7
+00:00:28,801 --> 00:00:29,515
+INÊS: Rui...
+
+8
+00:00:31,000 --> 00:00:34,340
+RUI: Avisa-me quando o céu estiver inteiro.
+
+9
+00:20:24,000 --> 00:20:31,094
+MARTA: Bem-vindos ao Retiro do Céu Inteiro. Esta semana não vamos prever nada. Vamos ler.
+
+10
+00:20:32,000 --> 00:20:35,883
+HEITOR: E quando é que se fala da minha proposta, Marta?
+
+11
+00:20:36,000 --> 00:20:40,979
+MARTA: Ao domingo, depois do solstício. Hoje falamos de céu.
+
+12
+00:21:02,000 --> 00:21:07,097
+HEITOR: Eu acredito em coisas que se medem. Mas respeito a tradição.
+
+13
+00:21:07,097 --> 00:21:11,934
+MARTA: E nós respeitamos quem mede. Venha ler, senhor Heitor.
+
+14
+00:21:40,000 --> 00:21:45,871
+CLARA: Isto é bonito. Mas nós viemos decidir se casamos em Junho ou se acabamos em Janeiro.
+
+15
+00:21:46,000 --> 00:21:49,721
+MIGUEL: Ela diz nós. Eu ainda não disse nada.
+
+16
+00:21:51,000 --> 00:21:55,433
+MARTA: É por isso que os Enamorados são duas figuras, e não uma.
+
+17
+00:22:10,000 --> 00:22:13,282
+OLÍVIA: Eu vim para não decidir nada durante uma semana.
+
+18
+00:22:14,000 --> 00:22:18,876
+MARTA: Então começou bem. Aqui as decisões tomam-se sozinhas.
+
+19
+00:22:36,000 --> 00:22:40,392
+ARTUR: A senhora sabe que eu passei a vida a olhar para cima?
+
+20
+00:22:40,392 --> 00:22:44,436
+MARTA: Sei. E mesmo assim veio até cá para ver melhor.
+
+21
+00:22:58,000 --> 00:23:00,808
+LÍDIA: Ouvi dizer que aqui o céu é outro.
+
+22
+00:23:02,000 --> 00:23:06,814
+MARTA: O céu é o mesmo. Aqui é que há menos coisas entre nós e ele.
+
+23
+00:23:20,000 --> 00:23:24,034
+VICENTE: Essa porta não se abre. Não desde o fogo.
+
+24
+00:23:26,000 --> 00:23:27,264
+INÊS: Que fogo?
+
+25
+00:23:29,000 --> 00:23:33,322
+VICENTE: O da noite da leitura. Pergunte à senhora Marta.
+
+26
+00:23:56,000 --> 00:23:56,714
+INÊS: Rui...
+
+27
+00:23:58,600 --> 00:24:00,535
+MARTA: O chá está servido.
+
+28
+00:24:14,000 --> 00:24:18,559
+DAMIÃO: Trinta anos, Marta. E a ala continua fechada.
+
+29
+00:24:21,000 --> 00:24:23,924
+MARTA: Damião... Ainda bem que vieste.
+
+30
+00:40:14,000 --> 00:40:23,748
+MARTA: Nesta casa lemos o céu e lemos as cartas. Não para saber o que vai acontecer. Para ver o que já está a acontecer.
+
+31
+00:40:32,000 --> 00:40:35,935
+SALOMÉ: Comei. Que as cartas não enchem a barriga a ninguém.
+
+32
+00:40:40,000 --> 00:40:45,166
+HEITOR: Marta, com todo o respeito: eu não acredito em nada disto.
+
+33
+00:40:45,166 --> 00:40:51,050
+MARTA: Ótimo. Os que não acreditam são os que melhor lêem. Olham sem rede.
+
+34
+00:41:06,000 --> 00:41:09,457
+OLÍVIA: A Justiça. Isto quer dizer que sou culpada?
+
+35
+00:41:11,000 --> 00:41:16,935
+MARTA: Quer dizer que a senhora é juíza até de si mesma. E que já julgou bastante.
+
+36
+00:41:24,000 --> 00:41:28,438
+HEITOR: E esta? O Imperador. Sou eu, suponho.
+
+37
+00:41:29,000 --> 00:41:37,366
+MARTA: Não é o senhor que manda na carta. É a carta que manda no senhor. O Imperador é aquele que tem medo de perder.
+
+38
+00:41:44,000 --> 00:41:48,068
+LÍDIA: A Lua... eu vivo atrás dela. E nunca a encontro.
+
+39
+00:41:49,000 --> 00:41:53,259
+MARTA: A lua é o medo. O medo também é uma forma de procurar.
+
+40
+00:42:01,000 --> 00:42:04,109
+INÊS: É do meu irmão. Ele morreu há um ano.
+
+41
+00:42:08,000 --> 00:42:18,042
+MARTA: Rui. Sol em Peixes, Lua em Escorpião, Ascendente em Virgem. Um homem que sentia tudo dentro de casa e sorria para fora.
+
+42
+00:42:20,000 --> 00:42:22,634
+INÊS: Ele esteve aqui, não esteve?
+
+43
+00:42:24,000 --> 00:42:27,121
+MARTA: Oito verões. Era o meu melhor aluno.
+
+44
+00:42:32,000 --> 00:42:38,647
+INÊS: Ele pediu-me para lhe dizer quando o céu estivesse inteiro. Eu não sei o que isso quer dizer.
+
+45
+00:42:42,000 --> 00:42:46,605
+MARTA: Não é ele que precisa de saber, minha querida. És tu.
+
+46
+00:42:52,000 --> 00:43:04,804
+MARTA: A torre não cai por castigo. Cai porque estava a tapar-te o céu. A lua é o medo. O teu, não o dele. E a Estrela... a Estrela já a tens há dois dias no quarto.
+
+47
+00:56:00,000 --> 00:56:02,077
+MARTA: Agora vem ver o céu.
+
+48
+00:59:06,000 --> 00:59:09,340
+RUI: Avisa-me quando o céu estiver inteiro.
+
+49
+01:00:12,000 --> 01:00:21,468
+TOMÁS: A água daqui sobe a quarenta e dois graus. Dizem que vem do centro da terra. Eu digo que vem do céu. Passa é por baixo.
+
+50
+01:00:28,000 --> 01:00:30,230
+INÊS: E o senhor acredita nisso?
+
+51
+01:00:32,000 --> 01:00:35,583
+TOMÁS: Acredito na água. O resto é conversa.
+
+52
+01:00:46,000 --> 01:00:49,663
+INÊS: Nunca tinha estado num sítio onde se lê o céu.
+
+53
+01:00:52,000 --> 01:00:55,577
+TOMÁS: Também se lê a água. A água não mente.
+
+54
+01:01:06,000 --> 01:01:11,941
+TOMÁS: Hoje à noite o céu fecha-se. Amanhã, ao nascer do sol, abre-se inteiro.
+
+55
+01:04:40,000 --> 01:04:44,045
+BEATRIZ: Solte os ombros. A senhora carrega o mundo ali.
+
+56
+01:04:48,000 --> 01:04:49,397
+INÊS: Só um mapa.
+
+57
+01:04:52,000 --> 01:04:54,808
+BEATRIZ: Os mapas pesam mais que o mundo.
+
+58
+01:05:10,000 --> 01:05:12,473
+CLARA: Então casamos ou não casamos?
+
+59
+01:05:16,000 --> 01:05:23,359
+MARTA: Os Enamorados não prometem para sempre. Prometem escolher outra vez. Todos os dias.
+
+60
+01:05:26,000 --> 01:05:27,802
+MIGUEL: E se eu escolher mal?
+
+61
+01:05:30,000 --> 01:05:33,492
+MARTA: Escolhe. E depois escolhe outra vez.
+
+62
+01:06:20,000 --> 01:06:29,005
+ARTUR: Vi o céu inteiro pela primeira vez aos nove anos, num quintal do Alentejo. Nunca mais deixei de o procurar.
+
+63
+01:06:32,000 --> 01:06:35,865
+MARTA: O Mundo é isso: saber que a viagem não acaba.
+
+64
+01:07:20,000 --> 01:07:26,074
+AURORA: Projecto Sala do Céu Inteiro. Autor: Rui. Isto é do teu irmão, não é?
+
+65
+01:07:30,000 --> 01:07:32,299
+INÊS: Onde é que encontraste isso?
+
+66
+01:07:34,000 --> 01:07:38,207
+AURORA: No arquivo. E há uma peça que falta: o horizonte.
+
+67
+01:09:00,000 --> 01:09:07,479
+HEITOR: Isto é bonito, Marta, mas não se paga. Tenho uma proposta para a ala fechada e para o resto.
+
+68
+01:09:12,000 --> 01:09:16,259
+MARTA: A ala não está à venda. Ainda não está acabada.
+
+69
+01:09:20,000 --> 01:09:22,669
+HEITOR: Não está acabada há oito anos.
+
+70
+01:09:24,000 --> 01:09:26,472
+MARTA: Por isso é que não está à venda.
+
+71
+01:22:00,000 --> 01:22:04,415
+VICENTE: Chega para as luzes. Para as caldeiras, não.
+
+72
+01:22:20,000 --> 01:22:24,525
+SALOMÉ: Com esta neve ninguém sai. Está tudo fechado lá fora.
+
+73
+01:22:30,000 --> 01:22:36,188
+MARTA: Então fiquem junto às velas. A noite mais escura é a que traz as perguntas.
+
+74
+01:23:40,000 --> 01:23:44,107
+OLÍVIA: A senhora já não me está a ler. Está-me a devolver o espelho.
+
+75
+01:23:50,000 --> 01:23:52,515
+MARTA: E o que é que o espelho mostra?
+
+76
+01:23:56,000 --> 01:23:59,877
+OLÍVIA: Que eu já decidi. Só não tive coragem de assinar.
+
+77
+01:24:02,000 --> 01:24:05,273
+MARTA: A coragem também se tira como uma carta.
+
+78
+01:25:20,000 --> 01:25:25,872
+HEITOR: A minha empresa está falida. Comprar esta estância é o meu último movimento.
+
+79
+01:25:30,000 --> 01:25:31,344
+MARTA: Ou o primeiro.
+
+80
+01:26:20,000 --> 01:26:25,664
+LÍDIA: A Torre. A minha torre já caiu. Só quero uma fotografia que preste.
+
+81
+01:26:28,000 --> 01:26:30,914
+MARTA: Então já estás livre para a tirar.
+
+82
+01:28:20,000 --> 01:28:22,634
+INÊS: Ele esteve aqui, não esteve?
+
+83
+01:28:26,000 --> 01:28:32,673
+MARTA: Oito verões. Era o meu melhor aluno. Era ele que tinha posto o projecto a funcionar.
+
+84
+01:28:40,000 --> 01:28:48,339
+MARTA: Quando o fogo acabou com a ala, ele não desistiu. E depois adoeceu, e não me deixou abrir aquela porta.
+
+85
+01:28:54,000 --> 01:29:00,496
+INÊS: Então ele não me pediu para avisar quando o céu estivesse inteiro. Pediu para o acabar.
+
+86
+01:29:04,000 --> 01:29:06,446
+MARTA: Pediu-te para o acabares.
+
+87
+01:30:20,000 --> 01:30:24,982
+DAMIÃO: Oito anos, Aurora. Oito anos a olhar para esta porta.
+
+88
+01:30:30,000 --> 01:30:34,288
+AURORA: Faltava sempre o horizonte. Então temos de o ir buscar.
+
+89
+01:47:30,000 --> 01:47:34,797
+TOMÁS: Inês! Volta! Não se resolve nada no meio da neve!
+
+90
+01:47:46,000 --> 01:47:49,282
+INÊS: O que é que se faz quando o céu está inteiro?
+
+91
+01:47:54,000 --> 01:47:58,404
+TOMÁS: Fica-se! Às vezes é a única coisa que falta fazer!
+
+92
+01:48:06,000 --> 01:48:06,946
+INÊS: Fica-se...
+
+93
+01:55:05,000 --> 01:55:08,212
+RUI: Ainda não. Falta o horizonte.
+
+94
+01:57:50,000 --> 01:57:53,398
+TOMÁS: Está tudo bem. Estamos os dois aqui.
+
+95
+01:58:16,000 --> 01:58:18,345
+MARTA: Vem. Ele deixou-te isto.
+
+96
+02:00:06,000 --> 02:00:13,444
+AURORA: Não falta nenhuma peça. Isto não projecta o horizonte porque o horizonte não se fabrica. Tem de ser visto.
+
+97
+02:00:22,000 --> 02:00:27,814
+DAMIÃO: Então vamos vê-lo. Todos. Ao nascer do sol, no miradouro.
+
+98
+02:00:44,000 --> 02:00:52,473
+HEITOR: Está aqui a minha assinatura. A ala fica para a estância. Com uma condição: o nome dele na porta.
+
+99
+02:00:56,000 --> 02:00:57,659
+MARTA: Rui. Aceito.
+
+100
+02:01:04,000 --> 02:01:10,161
+HEITOR: Não é caridade, Marta. É o meu último movimento. E quero fazê-lo bem.
+
+101
+02:01:16,000 --> 02:01:19,400
+MARTA: É por isso que o Imperador às vezes acerta.
+
+102
+02:01:36,000 --> 02:01:40,025
+OLÍVIA: A Justiça outra vez. Perdoo-me. Finalmente.
+
+103
+02:01:46,000 --> 02:01:50,225
+MARTA: A Justiça sem misericórdia é só uma prisão bonita.
+
+104
+02:02:02,000 --> 02:02:06,954
+CLARA: Vamos casar ao amanhecer. No miradouro. Se a senhora nos casar.
+
+105
+02:02:12,000 --> 02:02:16,988
+MARTA: Eu leio cartas, não casamentos. Mas levo as velas.
+
+106
+02:02:24,000 --> 02:02:25,409
+MIGUEL: E se chover?
+
+107
+02:02:28,000 --> 02:02:30,399
+CLARA: Não chove. A senhora leu.
+
+108
+02:02:52,000 --> 02:02:59,930
+ARTUR: Aurora, este mapa é teu. Foi o primeiro que tive. O céu não se guarda: passa-se.
+
+109
+02:03:04,000 --> 02:03:08,450
+AURORA: Eu sei. Vou apontar o telescópio para onde ainda não há nome.
+
+110
+02:03:20,000 --> 02:03:26,606
+LÍDIA: Tirei a fotografia. O céu inteiro reflectido na piscina. É para a senhora, Inês.
+
+111
+02:03:28,000 --> 02:03:30,646
+INÊS: É a coisa mais bonita que já vi.
+
+112
+02:03:34,000 --> 02:03:36,889
+LÍDIA: Não é minha. Eu só estava lá.
+
+113
+02:05:36,000 --> 02:05:45,636
+MARTA: O mapa é teu. A carta também. Amanhã, antes do sol, faz-se o que se faz com os mapas que já não precisam de nos guiar.
+
+114
+02:05:50,000 --> 02:05:51,206
+INÊS: Queimá-lo?
+
+115
+02:05:54,000 --> 02:05:55,740
+MARTA: Devolvê-lo ao céu.
+
+116
+02:06:00,000 --> 02:06:03,392
+MARTA: Toma. É a chave da Sala do Céu Inteiro.
+
+117
+02:20:20,000 --> 02:20:24,334
+SALOMÉ: Vamos! Antes que o sol se lembre de nascer sem nós!
+
+118
+02:20:36,000 --> 02:20:39,473
+TOMÁS: Cuidado com o gelo. Dê-me a mão, Inês.
+
+119
+02:20:44,000 --> 02:20:46,582
+INÊS: Consigo. Mas obrigada.
+
+120
+02:21:25,000 --> 02:21:34,936
+MARTA: O ascendente muda a cada duas horas. O dele era Virgem. O teu também. Durante duas horas por dia vocês são a mesma porta.
+
+121
+02:21:40,000 --> 02:21:43,056
+INÊS: Por isso é que ele dizia que eu era igual a ele.
+
+122
+02:21:46,000 --> 02:21:48,496
+MARTA: Ele dizia. E tinha razão.
+
+123
+02:22:10,000 --> 02:22:13,028
+INÊS: Adeus, Rui. Está inteiro.
+
+124
+02:22:18,000 --> 02:22:19,686
+RUI: Está inteiro.
+
+125
+02:23:04,000 --> 02:23:05,871
+AURORA: Olhem! O sol!
+
+126
+02:23:24,000 --> 02:23:26,657
+ARTUR: O sol! Olhem o sol!
+
+127
+02:23:40,000 --> 02:23:43,735
+CLARA: Miguel. Sim. Para sempre, outra vez.
+
+128
+02:23:48,000 --> 02:23:50,582
+MIGUEL: Para sempre, outra vez.
+
+129
+02:24:20,000 --> 02:24:23,536
+SALOMÉ: Nunca vi um sol assim. Nem em criança.
+
+130
+02:24:28,000 --> 02:24:31,617
+BEATRIZ: Chore, Salomé. Faz bem à pele.
+
+131
+02:24:40,000 --> 02:24:43,473
+SALOMÉ: Cale-se, Beatriz. Estou a comover-me.
+
+132
+02:39:08,000 --> 02:39:09,409
+RUI: Obrigado.
+
+133
+02:39:50,000 --> 02:39:51,027
+INÊS: Está.
+
+134
+02:40:10,000 --> 02:40:18,595
+AURORA: Projectores a postos. Isto é o nascer do sol do miradouro, gravado há vinte minutos. O céu inteiro. Com horizonte.
+
+135
+02:40:22,000 --> 02:40:26,739
+AURORA: Apontem para baixo. Vejam o sol lá em baixo, no centro.
+
+136
+02:40:30,000 --> 02:40:34,374
+MARTA: Está aberta. A Sala do Céu Inteiro está aberta.
+
+137
+02:40:40,000 --> 02:40:44,859
+DAMIÃO: Trinta anos, Marta. E valeu a pena esperar por este.
+
+138
+02:40:50,000 --> 02:40:53,876
+MARTA: Oito. Os trinta foram os que eu esperei por ti.
+
+139
+02:41:20,000 --> 02:41:22,311
+INÊS: Obrigada. Por tudo.
+
+140
+02:41:28,000 --> 02:41:32,500
+MARTA: Não me agradeças. Ele é que te conhecia antes de mim.
+
+141
+02:43:40,000 --> 02:43:46,196
+HEITOR: Se um dia quiserem vender, já sabem. Brincadeira. Cuide da porta.
+
+142
+02:43:50,000 --> 02:43:54,031
+MARTA: Cuido. E o senhor volte para ler o que se mede.
+
+143
+02:43:58,000 --> 02:44:00,322
+HEITOR: Volto. Prometo.
+
+144
+02:44:12,000 --> 02:44:15,398
+OLÍVIA: Volto no próximo solstício. Sem toga.
+
+145
+02:44:18,000 --> 02:44:20,771
+MARTA: E sem juiz. Só a senhora.
+
+146
+02:44:30,000 --> 02:44:33,317
+LÍDIA: Levo o céu comigo. Está na máquina.
+
+147
+02:44:36,000 --> 02:44:39,374
+INÊS: Manda-me uma. Das que não se explicam.
+
+148
+02:45:10,000 --> 02:45:15,282
+ARTUR: Aurora: aponta esse telescópio para onde ainda não há nome.
+
+149
+02:45:16,000 --> 02:45:21,300
+AURORA: Prometido, professor. E o seu mapa fica aqui, na parede do arquivo.
+
+150
+02:45:30,000 --> 02:45:33,987
+ARTUR: Então já não preciso de o procurar em lado nenhum.
+
+151
+02:49:40,000 --> 02:49:41,178
+TOMÁS: E agora?
+
+152
+02:49:47,000 --> 02:49:50,270
+INÊS: Agora fico. Até ao próximo céu.
+
+153
+02:49:56,000 --> 02:49:58,918
+TOMÁS: Posso trazer chá todas as manhãs?
+
+154
+02:50:02,000 --> 02:50:06,490
+INÊS: Pode. E uma manta. E o céu, se estiver bom.
+
+155
+02:56:48,000 --> 02:56:49,293
+INÊS: A Estrela.
+
+156
+02:57:04,000 --> 02:57:07,663
+INÊS: Uma para cada coisa que ainda não sabes dizer.
+
+157
+02:57:20,000 --> 02:57:22,016
+MARTA: E agora já sabes.
+
+158
+02:57:40,000 --> 02:57:42,981
+INÊS: Avisa-me quando o céu estiver inteiro.
+
