@@ -1,0 +1,21 @@
+{
+  "name": "three-city",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "CIDADE AURUM — filme de 10 minutos em three.js: pessoas numa cidade, 5 capítulos, 200 planos de 3 s",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "export": "node scripts/render.mjs --pipe --preset fast --crf 17",
+    "export:test": "node scripts/render.mjs --pipe --duration 12 --preset fast --crf 20 --out out/teste.mp4",
+    "preview-sheet": "node scripts/sheet.mjs out/cidade.mp4 out/cidade-sheet.jpg"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.6"
+  }
+}

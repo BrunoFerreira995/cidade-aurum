@@ -1,0 +1,13 @@
+{
+  "renderer": "city_bench (C++ software rasterizer)",
+  "width": 270, "height": 480, "threads": 10,
+  "frames": 1000000,
+  "seconds": 1181.679,
+  "ms_per_frame": 1.1817,
+  "fps": 846.25,
+  "mpx_per_s": 109.67,
+  "film_hours_equiv_30fps": 9.26,
+  "init_ms": 1.90,
+  "checksum": "ec3a4901ab3fee80",
+  "note": "corrida oficial (regravada a partir do log; o ficheiro original foi truncado por uma re-execução cancelada)"
+}

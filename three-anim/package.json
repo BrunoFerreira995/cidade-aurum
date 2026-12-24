@@ -1,0 +1,20 @@
+{
+  "name": "three-anim",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "export": "node scripts/render.mjs",
+    "export:low": "node scripts/render.mjs --width 1280 --height 720 --fps 30",
+    "export:gif": "node scripts/render.mjs --width 960 --height 540 --fps 24 --out out/animacao.gif"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.6"
+  }
+}

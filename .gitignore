@@ -1,0 +1,21 @@
+# dependências / sistema
+node_modules/
+.DS_Store
+*.swp
+.vscode/*.log
+
+# builds
+dist/
+city-cpp/city_bench
+city-cpp/out/*.ppm
+city-cpp/out/tmp/
+
+# vídeos grandes (regenerar com os comandos dos READMEs)
+city-cpp/out/acao-3h.mp4
+city-cpp/out/cidade-9h.mp4
+three-city/out/cidade.mp4
+three-city/out/*.log
+**/out/teste.mp4
+**/out/qa*.mp4
+**/out/aurum-fast.mp4
+**/out/aurum.gif

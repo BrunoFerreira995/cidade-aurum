@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>CIDADE AURUM — um filme de 10 minutos em three.js</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #02040a; overflow: hidden; }
+      body { display: flex; align-items: center; justify-content: center; }
+      canvas { display: block; }
+      #hud {
+        position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%);
+        padding: 6px 14px; font: 12px/1.3 ui-monospace, SFMono-Regular, Menlo, monospace;
+        color: #8fa8c8; background: rgba(4, 10, 20, 0.65); border: 1px solid rgba(80, 160, 200, 0.18);
+        border-radius: 999px; pointer-events: none; user-select: none; white-space: nowrap;
+        letter-spacing: 0.06em;
+      }
+      #hud b { color: #eac664; font-weight: 600; }
+      body.export #hud { display: none; }
+    </style>
+  </head>
+  <body>
+    <div id="hud">CIDADE <b>AURUM</b> · 10 min · 5 capítulos · 200 planos de 3,0 s · preview em tempo real · exporte com <b>pnpm export</b></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

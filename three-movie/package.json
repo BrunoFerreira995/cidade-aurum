@@ -1,0 +1,22 @@
+{
+  "name": "three-movie",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AURUM — curta-metragem vertical em three.js (4 planos de 3 s), no estilo de Ouro-XAUUSD / Saturno / Visão-Computacional",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "export": "node scripts/render.mjs",
+    "export:fast": "node scripts/render.mjs --preset fast --out out/aurum-fast.mp4",
+    "export:gif": "node scripts/render.mjs --width 540 --height 960 --fps 24 --codec gif --out out/aurum.gif",
+    "preview-sheet": "node scripts/sheet.mjs"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.6"
+  }
+}

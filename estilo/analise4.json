@@ -1,0 +1,162 @@
+{
+ "ouro_fit": {
+  "omega_deg_frame": 4.68,
+  "omega_deg_s": 140.3,
+  "rpm": 23.4,
+  "revs_3s": 1.17,
+  "periodo_s": 2.57,
+  "p0_deg": 165.4,
+  "rmse_ratio_robusto": 0.064,
+  "rmse_ratio_total": 0.09,
+  "edge_frames": [
+   23,
+   60
+  ],
+  "front_frames": [
+   42,
+   80,
+   87
+  ],
+  "D_px": 838,
+  "w_min": 112,
+  "w_max": 838
+ },
+ "saturno_moon": {
+  "T_frames": 60.0,
+  "T_s": 2.0,
+  "cx": 44437.2,
+  "cy": -18083.6,
+  "semi_x": 44100.4,
+  "semi_y": 19748.5,
+  "ratio_xy": 2.23,
+  "rmse_px": 116.2,
+  "n": 68,
+  "angular_speed_deg_s": 180.0,
+  "direction": "anti-horário",
+  "x_range": [
+   194.0,
+   831.5
+  ],
+  "y_range": [
+   1383.6,
+   1714.1
+  ],
+  "dist_traveled_px": 1529.0,
+  "speed_px_s": 515.4
+ },
+ "saturno_rot": {
+  "disco_planeta_r100_330": {
+   "total_deg": 0.0,
+   "deg_s": -11.29,
+   "deg_frame": -0.376,
+   "max_dev_deg": 158.4,
+   "corr_mean": 0.0,
+   "series": [
+    0.0,
+    -4.6,
+    21.0,
+    5.5,
+    9.9,
+    12.6,
+    -14.5,
+    -19.0,
+    -10.4
+   ]
+  },
+  "aneis_r350_500": {
+   "total_deg": 359.0,
+   "deg_s": 62.71,
+   "deg_frame": 2.09,
+   "max_dev_deg": 729.1,
+   "corr_mean": 0.0,
+   "series": [
+    0.0,
+    -76.4,
+    -586.9,
+    -374.7,
+    -486.1,
+    -754.5,
+    -554.5,
+    -550.0,
+    220.1
+   ]
+  }
+ },
+ "visao_rot": {
+  "iris_interno_r70_240": {
+   "total_deg": 360.3,
+   "deg_s": 106.36,
+   "deg_frame": 3.545,
+   "max_dev_deg": 248.5,
+   "corr_mean": 0.0,
+   "series": [
+    0.0,
+    95.0,
+    -7.0,
+    21.4,
+    205.0,
+    108.0,
+    139.2,
+    194.0,
+    311.1
+   ]
+  },
+  "anel_medio_r250_390": {
+   "total_deg": -360.1,
+   "deg_s": -180.51,
+   "deg_frame": -6.017,
+   "max_dev_deg": 142.0,
+   "corr_mean": 0.0,
+   "series": [
+    0.0,
+    33.9,
+    70.5,
+    -106.0,
+    -167.5,
+    -195.0,
+    -280.5,
+    -391.0,
+    -393.1
+   ]
+  },
+  "anel_externo_r390_480": {
+   "total_deg": 0.5,
+   "deg_s": -31.9,
+   "deg_frame": -1.063,
+   "max_dev_deg": 288.5,
+   "corr_mean": 0.0,
+   "series": [
+    0.0,
+    7.0,
+    -144.6,
+    221.4,
+    194.4,
+    166.0,
+    329.4,
+    -119.0,
+    -39.9
+   ]
+  }
+ },
+ "visao_laser_fit": {
+  "T_frames": 88.75,
+  "T_s": 2.958,
+  "mean": 945.1,
+  "amp": 426.14,
+  "peak_to_peak": 852.29,
+  "phase_rad": 0.675,
+  "rmse": 11.79,
+  "r2": 0.998,
+  "vmax_px_s": 905.1
+ },
+ "visao_cyan_fit": {
+  "T_frames": 45.0,
+  "T_s": 1.5,
+  "mean": 81.29,
+  "amp": 24.73,
+  "peak_to_peak": 49.46,
+  "phase_rad": -1.807,
+  "rmse": 6.58,
+  "r2": 0.876
+ }
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>Three Anim — estúdio de animação</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #0b0e17; overflow: hidden; }
+      canvas { display: block; width: 100vw; height: 100vh; }
+      #hud {
+        position: fixed; left: 16px; bottom: 14px; padding: 6px 10px;
+        font: 12px/1.3 ui-monospace, SFMono-Regular, Menlo, monospace;
+        color: #9fb0d0; background: rgba(11, 14, 23, 0.6); border-radius: 6px;
+        pointer-events: none; user-select: none;
+      }
+      body.export #hud { display: none; }
+      body.export canvas { width: auto; height: auto; }
+    </style>
+  </head>
+  <body>
+    <div id="hud">preview em tempo real · exporte com <b>npm run export</b></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+A/B intercalado (base = antes das otimizações DSA; final = counting sort por banda + LOD 3 níveis + fast-path flat + sprites pré-multiplicados + tiras planas + bloom meia-res nearest). ms/frame, 10 threads. Máquina com carga externa (~6-7), por isso compara-se aos pares.
+
+270x480, 8000 frames por medição:
+base: 0.7310 0.7480 0.7750 0.8278 0.8859 0.9994 1.1816   -> min 0.7310  mediana 0.8278
+final:0.5941 0.6046 0.6307 0.6918 0.7573 0.8763 1.0337   -> min 0.5941  mediana 0.6918
+rácio final/base por ronda: 0.81 0.81 0.81 0.84 0.85 0.88 0.87   -> -13% a -19% (min: -18.7%, mediana: -16.4%)
+
+1080x1920, 150 frames por medição:
+base: 16.1297 17.2265 21.9500 19.5859   -> min 16.13
+final:13.2611 13.5751 17.3838 15.5129   -> min 13.26
+rácio: 0.82 0.79 0.79 0.79   -> -18% a -21%
+
+Sustentado (final): 200000 frames 270x480 10 threads -> 184.478 s = 0.9224 ms/frame = 1084 fps (máquina carregada)
+1080x1920 300 frames: base 13.21 ms (75.7 fps) -> final 9.64 ms (103.7 fps)
+Checksum final (200k frames): 5f91ec7e20b6fb00 ; 3000 frames: 74ead35a25749ef0 (igual com 1 e 10 threads)
+Perfil single-thread (270x480) antes: build .023 / buckets .008 / drawBand .934 (céu .088, tris .692, sprites+chuva .154) / bright .040 / blur .019 / tonemap .507 = 1.53 ms
+Perfil single-thread depois: ver README.

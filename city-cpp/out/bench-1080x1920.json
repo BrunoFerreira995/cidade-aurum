@@ -1,0 +1,12 @@
+{
+  "renderer": "city_bench (C++ software rasterizer)",
+  "width": 1080, "height": 1920, "threads": 10,
+  "frames": 300,
+  "seconds": 1.932,
+  "ms_per_frame": 6.4407,
+  "fps": 155.26,
+  "mpx_per_s": 321.95,
+  "film_hours_equiv_30fps": 0.00,
+  "init_ms": 1.01,
+  "checksum": "7c72d31e3f05af10"
+}
