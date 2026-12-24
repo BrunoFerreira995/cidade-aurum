@@ -10,6 +10,7 @@ sem atores, sem footage, sem GPU dedicada — e com exportação determinística
 | [`three-movie/`](three-movie/) | Curta **AURUM** (12 s): 4 planos de 3 s em loop (moeda, Saturno, HUD, título) | three.js + bloom | `out/filme.mp4`, `out/filme-sheet.jpg`, `out/stills/` |
 | [`three-anim/`](three-anim/) | Projeto-base de animação three.js com exportador MP4 | three.js + Vite | `out/animacao.mp4` |
 | [`estilo/`](estilo/) | **Análise de estilo** de 3 vídeos de referência (cor, luz, movimento, ritmo, padrões) + scripts de medição | Python + OpenCV | `estilo.md`, `analise*.py`, `analise*.json` |
+| [`roteiros/`](roteiros/) | **ASCENDENTE** — roteiro de curta-metragem (10 min) num spa de montanha de astrologia e tarot, com o movimento de câmara “entrar no ator” | guião + notas de realização | [`ROTEIRO-MONTANHA-SPA.md`](roteiros/ROTEIRO-MONTANHA-SPA.md) |
 
 ## Destaques numéricos (Apple M4, 10 núcleos)
 
@@ -34,6 +35,7 @@ cidade-aurum/
 ├── README.md · LICENSE (MIT) · .gitignore · cidade-aurum.code-workspace
 ├── .vscode/             tarefas (build, benchmarks, exports), launch (lldb), extensões, settings
 ├── estilo/              análise de estilo (estilo.md + scripts + dados)
+├── roteiros/            roteiros de filmes — ASCENDENTE (montanha, spa, astrologia e tarot)
 ├── three-anim/          base three.js → MP4
 ├── three-movie/         curta AURUM (12 s)
 ├── three-city/          CIDADE AURUM (10 min, WebGL)
