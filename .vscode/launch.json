@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C++: depurar still de ação (explosão 17:30)",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/city-cpp/city_bench",
+      "args": ["--action", "--w", "540", "--h", "960", "--at", "1050.5", "--ppm", "${workspaceFolder}/city-cpp/out/stills-acao/_debug.ppm"],
+      "cwd": "${workspaceFolder}/city-cpp",
+      "preLaunchTask": "C++: compilar renderer"
+    },
+    {
+      "name": "C++: depurar benchmark curto",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/city-cpp/city_bench",
+      "args": ["--w", "270", "--h", "480", "--frames", "2000", "--threads", "1"],
+      "cwd": "${workspaceFolder}/city-cpp",
+      "preLaunchTask": "C++: compilar renderer"
+    }
+  ]
+}

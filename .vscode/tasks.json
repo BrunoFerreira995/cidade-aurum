@@ -1,0 +1,118 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "C++: compilar renderer",
+      "type": "shell",
+      "command": "make",
+      "options": { "cwd": "${workspaceFolder}/city-cpp" },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "C++: benchmark curto (20k frames)",
+      "type": "shell",
+      "command": "./city_bench --w 270 --h 480 --frames 20000",
+      "options": { "cwd": "${workspaceFolder}/city-cpp" },
+      "dependsOn": "C++: compilar renderer",
+      "problemMatcher": []
+    },
+    {
+      "label": "C++: benchmark 1 000 000 frames",
+      "type": "shell",
+      "command": "./city_bench --w 270 --h 480 --frames 1000000 --threads 10 > out/bench-270x480-1M.json 2> out/bench-270x480-1M.log",
+      "options": { "cwd": "${workspaceFolder}/city-cpp" },
+      "dependsOn": "C++: compilar renderer",
+      "problemMatcher": []
+    },
+    {
+      "label": "C++: still de ação (explosão 17:30)",
+      "type": "shell",
+      "command": "./city_bench --action --w 540 --h 960 --at 1050.5 --ppm out/stills-acao/explosao-17m30.ppm && ffmpeg -y -loglevel error -i out/stills-acao/explosao-17m30.ppm -q:v 2 out/stills-acao/explosao-17m30.jpg && rm out/stills-acao/explosao-17m30.ppm",
+      "options": { "cwd": "${workspaceFolder}/city-cpp" },
+      "dependsOn": "C++: compilar renderer",
+      "problemMatcher": []
+    },
+    {
+      "label": "C++: still de ação (clímax 158:30)",
+      "type": "shell",
+      "command": "./city_bench --action --w 540 --h 960 --at 9510.6 --ppm out/stills-acao/climax-158m30.ppm && ffmpeg -y -loglevel error -i out/stills-acao/climax-158m30.ppm -q:v 2 out/stills-acao/climax-158m30.jpg && rm out/stills-acao/climax-158m30.ppm",
+      "options": { "cwd": "${workspaceFolder}/city-cpp" },
+      "dependsOn": "C++: compilar renderer",
+      "problemMatcher": []
+    },
+    {
+      "label": "three-city: instalar dependências",
+      "type": "shell",
+      "command": "npm install",
+      "options": { "cwd": "${workspaceFolder}/three-city" },
+      "problemMatcher": []
+    },
+    {
+      "label": "three-city: preview (dev)",
+      "type": "shell",
+      "command": "npm run dev",
+      "options": { "cwd": "${workspaceFolder}/three-city" },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "three-city: exportar filme 10 min",
+      "type": "shell",
+      "command": "npm run export",
+      "options": { "cwd": "${workspaceFolder}/three-city" },
+      "problemMatcher": []
+    },
+    {
+      "label": "three-city: folha de contacto",
+      "type": "shell",
+      "command": "npm run preview-sheet",
+      "options": { "cwd": "${workspaceFolder}/three-city" },
+      "problemMatcher": []
+    },
+    {
+      "label": "three-movie: instalar dependências",
+      "type": "shell",
+      "command": "npm install",
+      "options": { "cwd": "${workspaceFolder}/three-movie" },
+      "problemMatcher": []
+    },
+    {
+      "label": "three-movie: preview (dev)",
+      "type": "shell",
+      "command": "npm run dev",
+      "options": { "cwd": "${workspaceFolder}/three-movie" },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "three-movie: exportar curta 12 s",
+      "type": "shell",
+      "command": "npm run export",
+      "options": { "cwd": "${workspaceFolder}/three-movie" },
+      "problemMatcher": []
+    },
+    {
+      "label": "three-anim: instalar dependências",
+      "type": "shell",
+      "command": "npm install",
+      "options": { "cwd": "${workspaceFolder}/three-anim" },
+      "problemMatcher": []
+    },
+    {
+      "label": "three-anim: preview (dev)",
+      "type": "shell",
+      "command": "npm run dev",
+      "options": { "cwd": "${workspaceFolder}/three-anim" },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "three-anim: exportar",
+      "type": "shell",
+      "command": "npm run export",
+      "options": { "cwd": "${workspaceFolder}/three-anim" },
+      "problemMatcher": []
+    }
+  ]
+}

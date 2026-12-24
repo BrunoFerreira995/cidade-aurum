@@ -1,0 +1,10 @@
+{
+  "files.exclude": { "**/.DS_Store": true, "**/node_modules": true },
+  "search.exclude": { "**/node_modules": true, "**/package-lock.json": true },
+  "C_Cpp.default.cppStandard": "c++17",
+  "C_Cpp.default.compilerPath": "/usr/bin/clang++",
+  "C_Cpp.default.intelliSenseMode": "macos-clang-arm64",
+  "editor.formatOnSave": false,
+  "markdown.preview.breaks": true,
+  "terminal.integrated.cwd": "${workspaceFolder}"
+}
